@@ -1,6 +1,6 @@
 // Generado automáticamente cada día. No editar a mano.
 window.GARZI_DATA = {
-  "updatedAt": "2026-11-27T16:25:11.340Z",
+  "updatedAt": "2026-11-28T15:18:15.303Z",
   "countries": {
     "ES": "España",
     "US": "Estados Unidos"
@@ -10,300 +10,300 @@ window.GARZI_DATA = {
       "id": "ES-humor-0",
       "country": "ES",
       "type": "humor",
-      "topic": "Baloncesto",
-      "context": "62-93 España se reviste de grande en Montenegro",
-      "traffic": "10000+",
-      "title": "😂 Humor: Baloncesto",
-      "why": "Se está disparando en búsquedas en España AHORA (10000+ búsquedas y subiendo). Lo que ha pasado: «62-93 España se reviste de grande en Montenegro». La gente ya lo está comentando, así que un vídeo de humor se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
-      "script": "🎯 ÁNGULO VIRAL: «62-93 España se reviste de grande en Montenegro». Busca aquí la incoherencia, la exageración o lo absurdo.\n🎬 GANCHO (0-3s): suelta el dato más fuerte a bocajarro — «Resulta que Baloncesto… y aún no me lo creo.»\n😂 DESARROLLO (3-12s): tu reacción exagerada + imita a los típicos comentarios de redes sobre esto.\n🔥 REMATE (último seg): punchline o giro que invite a discutir (la polémica = más alcance).\n📌 CTA: pregunta que obligue a comentar — «¿Estoy yo solo o…?»",
-      "source": {
-        "name": "Federación Española de Baloncesto",
-        "url": "https://www.feb.es/2026/11/26/baloncesto/espana-reviste-grande-montenegro/106620.aspx"
-      }
-    },
-    {
-      "id": "ES-rap-1",
-      "country": "ES",
-      "type": "rap",
-      "topic": "Beatriz Biedma",
-      "context": "Cintia Rocho, en sede judicial: \"Descubrí la gravedad con la anotación de la agenda de Leire Díez: 'Jueza. Badajoz. La Celsa. Heroína y gitano'\"",
-      "traffic": "1000+",
-      "title": "🎤 Rap: Beatriz Biedma",
-      "why": "Se está disparando en búsquedas en España AHORA (1000+ búsquedas y subiendo). Lo que ha pasado: «Cintia Rocho, en sede judicial: \"Descubrí la gravedad con la anotación de la agenda de Leire Díez: 'Jueza. Badajoz. La Celsa. Heroína y gitano'\"». La gente ya lo está comentando, así que un vídeo de rap se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
-      "script": "🎯 ÁNGULO VIRAL: convierte «Cintia Rocho, en sede judicial: \"Descubrí la gravedad con la anotación de la agenda de Leire Díez: 'Jueza. Badajoz. La Celsa. Heroína y gitano'\"» en barras con punchlines.\n🎤 ESTRIBILLO (2 líneas pegadizas) sobre Beatriz Biedma.\n🎶 ESTROFA (6-8 barras): cuenta la movida con rimas internas y nombres propios.\n🔥 PUNCHLINE final: el remate más fuerte en el último segundo (que haga loop).\n🎚️ BEAT: tempo medio-alto, deja huecos para los gestos.",
+      "topic": "Puñetazo",
+      "context": "Detenida una joven de 22 años en Jaca (Huesca) por dar un puñetazo a una concejala de Vox",
+      "traffic": "2000+",
+      "title": "😂 Humor: Puñetazo",
+      "why": "Se está disparando en búsquedas en España AHORA (2000+ búsquedas y subiendo). Lo que ha pasado: «Detenida una joven de 22 años en Jaca (Huesca) por dar un puñetazo a una concejala de Vox». La gente ya lo está comentando, así que un vídeo de humor se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
+      "script": "🎯 ÁNGULO VIRAL: «Detenida una joven de 22 años en Jaca (Huesca) por dar un puñetazo a una concejala de Vox». Busca aquí la incoherencia, la exageración o lo absurdo.\n🎬 GANCHO (0-3s): suelta el dato más fuerte a bocajarro — «Resulta que Puñetazo… y aún no me lo creo.»\n😂 DESARROLLO (3-12s): tu reacción exagerada + imita a los típicos comentarios de redes sobre esto.\n🔥 REMATE (último seg): punchline o giro que invite a discutir (la polémica = más alcance).\n📌 CTA: pregunta que obligue a comentar — «¿Estoy yo solo o…?»",
       "source": {
         "name": "El Mundo",
-        "url": "https://www.elmundo.es/espana/2026/11/27/6b09852c21efa0af078b4573.html"
+        "url": "https://www.elmundo.es/aragon/2026/11/28/6b0ad255e9cf4ac4118b4570.html"
       }
     },
     {
-      "id": "ES-humor-2",
-      "country": "ES",
-      "type": "humor",
-      "topic": "Cristina Pardo",
-      "context": "El tenso rifirrafe entre Cristina Pardo y José Bono por sus acusaciones contra los periodistas: \"No es usted el primer político que arremete contra la prensa\"",
-      "traffic": "500+",
-      "title": "😂 Humor: Cristina Pardo",
-      "why": "Se está disparando en búsquedas en España AHORA (500+ búsquedas y subiendo). Lo que ha pasado: «El tenso rifirrafe entre Cristina Pardo y José Bono por sus acusaciones contra los periodistas: \"No es usted el primer político que arremete contra la prensa\"». La gente ya lo está comentando, así que un vídeo de humor se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
-      "script": "🎯 ÁNGULO VIRAL: «El tenso rifirrafe entre Cristina Pardo y José Bono por sus acusaciones contra los periodistas: \"No es usted el primer político que arremete contra la prensa\"». Busca aquí la incoherencia, la exageración o lo absurdo.\n🎬 GANCHO (0-3s): suelta el dato más fuerte a bocajarro — «Resulta que Cristina Pardo… y aún no me lo creo.»\n😂 DESARROLLO (3-12s): tu reacción exagerada + imita a los típicos comentarios de redes sobre esto.\n🔥 REMATE (último seg): punchline o giro que invite a discutir (la polémica = más alcance).\n📌 CTA: pregunta que obligue a comentar — «¿Estoy yo solo o…?»",
-      "source": {
-        "name": "Antena 3",
-        "url": "https://www.antena3.com/programas/mesa/tenso-rifirrafe-cristina-pardo-jose-bono-sus-acusaciones-periodistas-usted-primer-politico-que-arremete-prensa_202611266b07ee81f6da642efefb67b7.html"
-      }
-    },
-    {
-      "id": "ES-pov-3",
+      "id": "ES-pov-1",
       "country": "ES",
       "type": "pov",
-      "topic": "Binance",
-      "context": "Binance hack: US seeks to recover over USD 1 billion in crypto assets",
-      "traffic": "500+",
-      "title": "🎭 POV: Binance",
-      "why": "Se está disparando en búsquedas en España AHORA (500+ búsquedas y subiendo). Lo que ha pasado: «Binance hack: US seeks to recover over USD 1 billion in crypto assets». La gente ya lo está comentando, así que un vídeo de POV se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
-      "script": "🎯 ÁNGULO VIRAL: ponte EN la situación de «Binance hack: US seeks to recover over USD 1 billion in crypto assets».\n🎬 TEXTO EN PANTALLA: «POV: te enteras de que Binance…»\n🎭 ACTUACIÓN (0-10s): solo gestos y reacción, música in crescendo.\n🔄 GIRO (10-18s): cambia el punto de vista — resulta que tú eras parte de la historia.\n🔥 REMATE: frase final a cámara. Texto: «y así fue como…».",
+      "topic": "Albacete - Tenerife",
+      "context": "Albacete - Tenerife, en directo: LaLiga Hypermotion, hoy en vivo",
+      "traffic": "2000+",
+      "title": "🎭 POV: Albacete - Tenerife",
+      "why": "Se está disparando en búsquedas en España AHORA (2000+ búsquedas y subiendo). Lo que ha pasado: «Albacete - Tenerife, en directo: LaLiga Hypermotion, hoy en vivo». La gente ya lo está comentando, así que un vídeo de POV se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
+      "script": "🎯 ÁNGULO VIRAL: ponte EN la situación de «Albacete - Tenerife, en directo: LaLiga Hypermotion, hoy en vivo».\n🎬 TEXTO EN PANTALLA: «POV: te enteras de que Albacete - Tenerife…»\n🎭 ACTUACIÓN (0-10s): solo gestos y reacción, música in crescendo.\n🔄 GIRO (10-18s): cambia el punto de vista — resulta que tú eras parte de la historia.\n🔥 REMATE: frase final a cámara. Texto: «y así fue como…».",
       "source": {
-        "name": "https://internationalfinance.com/",
-        "url": "https://internationalfinance.com/currency/binance-hack-us-seeks-to-recover-over-usd-1-billion-in-crypto-assets/"
+        "name": "Diario AS",
+        "url": "https://as.com/futbol/segunda/albacete-tenerife-en-directo-laliga-hypermotion-hoy-en-vivo-f202611-d/"
+      }
+    },
+    {
+      "id": "ES-rap-2",
+      "country": "ES",
+      "type": "rap",
+      "topic": "Màlaga - Ath. Bilbao",
+      "context": "Málaga CF - Athletic Club: alineaciones, horario, dónde ver, pronósticos y estadísticas",
+      "traffic": "500+",
+      "title": "🎤 Rap: Màlaga - Ath. Bilbao",
+      "why": "Se está disparando en búsquedas en España AHORA (500+ búsquedas y subiendo). Lo que ha pasado: «Málaga CF - Athletic Club: alineaciones, horario, dónde ver, pronósticos y estadísticas». La gente ya lo está comentando, así que un vídeo de rap se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
+      "script": "🎯 ÁNGULO VIRAL: convierte «Málaga CF - Athletic Club: alineaciones, horario, dónde ver, pronósticos y estadísticas» en barras con punchlines.\n🎤 ESTRIBILLO (2 líneas pegadizas) sobre Màlaga - Ath. Bilbao.\n🎶 ESTROFA (6-8 barras): cuenta la movida con rimas internas y nombres propios.\n🔥 PUNCHLINE final: el remate más fuerte en el último segundo (que haga loop).\n🎚️ BEAT: tempo medio-alto, deja huecos para los gestos.",
+      "source": {
+        "name": "Betfair",
+        "url": "https://www.betfair.es/blog/futbol/futbol-espanol/laliga/malaga-cf---athletic-club-alineaciones-horario-donde-ver-pronosticos-y-estadisticas-271126-1377.html"
+      }
+    },
+    {
+      "id": "ES-humor-3",
+      "country": "ES",
+      "type": "humor",
+      "topic": "Menú",
+      "context": "Desde España llega a Cuba el Menú del día en Demasie",
+      "traffic": "500+",
+      "title": "😂 Humor: Menú",
+      "why": "Se está disparando en búsquedas en España AHORA (500+ búsquedas y subiendo). Lo que ha pasado: «Desde España llega a Cuba el Menú del día en Demasie». La gente ya lo está comentando, así que un vídeo de humor se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
+      "script": "🎯 ÁNGULO VIRAL: «Desde España llega a Cuba el Menú del día en Demasie». Busca aquí la incoherencia, la exageración o lo absurdo.\n🎬 GANCHO (0-3s): suelta el dato más fuerte a bocajarro — «Resulta que Menú… y aún no me lo creo.»\n😂 DESARROLLO (3-12s): tu reacción exagerada + imita a los típicos comentarios de redes sobre esto.\n🔥 REMATE (último seg): punchline o giro que invite a discutir (la polémica = más alcance).\n📌 CTA: pregunta que obligue a comentar — «¿Estoy yo solo o…?»",
+      "source": {
+        "name": "el boletin",
+        "url": "https://www.elboletin.com/desde-espana-llega-a-cuba-el-menu-del-dia-en-demasie/"
       }
     },
     {
       "id": "ES-pov-4",
       "country": "ES",
       "type": "pov",
-      "topic": "Literatura",
-      "context": "El Brasil de las haciendas de cacao y la literatura, de la mano del escritor Jorge Amado",
+      "topic": "Leeds - Coventry City",
+      "context": "Leeds United vs Coventry City: Premier League preview, team news, stats & head-to-head",
       "traffic": "500+",
-      "title": "🎭 POV: Literatura",
-      "why": "Se está disparando en búsquedas en España AHORA (500+ búsquedas y subiendo). Lo que ha pasado: «El Brasil de las haciendas de cacao y la literatura, de la mano del escritor Jorge Amado». La gente ya lo está comentando, así que un vídeo de POV se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
-      "script": "🎯 ÁNGULO VIRAL: ponte EN la situación de «El Brasil de las haciendas de cacao y la literatura, de la mano del escritor Jorge Amado».\n🎬 TEXTO EN PANTALLA: «POV: te enteras de que Literatura…»\n🎭 ACTUACIÓN (0-10s): solo gestos y reacción, música in crescendo.\n🔄 GIRO (10-18s): cambia el punto de vista — resulta que tú eras parte de la historia.\n🔥 REMATE: frase final a cámara. Texto: «y así fue como…».",
+      "title": "🎭 POV: Leeds - Coventry City",
+      "why": "Se está disparando en búsquedas en España AHORA (500+ búsquedas y subiendo). Lo que ha pasado: «Leeds United vs Coventry City: Premier League preview, team news, stats & head-to-head». La gente ya lo está comentando, así que un vídeo de POV se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
+      "script": "🎯 ÁNGULO VIRAL: ponte EN la situación de «Leeds United vs Coventry City: Premier League preview, team news, stats & head-to-head».\n🎬 TEXTO EN PANTALLA: «POV: te enteras de que Leeds - Coventry City…»\n🎭 ACTUACIÓN (0-10s): solo gestos y reacción, música in crescendo.\n🔄 GIRO (10-18s): cambia el punto de vista — resulta que tú eras parte de la historia.\n🔥 REMATE: frase final a cámara. Texto: «y así fue como…».",
       "source": {
-        "name": "EL PAÍS",
-        "url": "https://elpais.com/elviajero/lonely-planet/2026-11-26/el-brasil-de-las-haciendas-de-cacao-y-la-literatura-de-la-mano-del-escritor-jorge-amado.html"
+        "name": "BBC",
+        "url": "https://www.bbc.com/sport/football/live/c6dx1kdx25dnt"
       }
     },
     {
       "id": "ES-rap-5",
       "country": "ES",
       "type": "rap",
-      "topic": "Biocultura",
-      "context": "La reina Letizia sorprende de compras en BioCultura: del suplemento de colágeno a la pasta de dientes sin flúor que se ha llevado",
-      "traffic": "500+",
-      "title": "🎤 Rap: Biocultura",
-      "why": "Se está disparando en búsquedas en España AHORA (500+ búsquedas y subiendo). Lo que ha pasado: «La reina Letizia sorprende de compras en BioCultura: del suplemento de colágeno a la pasta de dientes sin flúor que se ha llevado». La gente ya lo está comentando, así que un vídeo de rap se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
-      "script": "🎯 ÁNGULO VIRAL: convierte «La reina Letizia sorprende de compras en BioCultura: del suplemento de colágeno a la pasta de dientes sin flúor que se ha llevado» en barras con punchlines.\n🎤 ESTRIBILLO (2 líneas pegadizas) sobre Biocultura.\n🎶 ESTROFA (6-8 barras): cuenta la movida con rimas internas y nombres propios.\n🔥 PUNCHLINE final: el remate más fuerte en el último segundo (que haga loop).\n🎚️ BEAT: tempo medio-alto, deja huecos para los gestos.",
+      "topic": "Gta 6 Pc Rockstar",
+      "context": "GTA 6: The AI race to clone the world's biggest video game for PC",
+      "traffic": "200+",
+      "title": "🎤 Rap: Gta 6 Pc Rockstar",
+      "why": "Se está disparando en búsquedas en España AHORA (200+ búsquedas y subiendo). Lo que ha pasado: «GTA 6: The AI race to clone the world's biggest video game for PC». La gente ya lo está comentando, así que un vídeo de rap se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
+      "script": "🎯 ÁNGULO VIRAL: convierte «GTA 6: The AI race to clone the world's biggest video game for PC» en barras con punchlines.\n🎤 ESTRIBILLO (2 líneas pegadizas) sobre Gta 6 Pc Rockstar.\n🎶 ESTROFA (6-8 barras): cuenta la movida con rimas internas y nombres propios.\n🔥 PUNCHLINE final: el remate más fuerte en el último segundo (que haga loop).\n🎚️ BEAT: tempo medio-alto, deja huecos para los gestos.",
       "source": {
-        "name": "Mujerhoy",
-        "url": "https://www.mujerhoy.com/celebrities/realeza/reina-letizia-compras-biocultura-feria-productos-ecologicos-suplemento-colageno-20261127124145-nt.html"
+        "name": "BBC",
+        "url": "https://www.bbc.com/news/articles/c64gn8pe5eeqo"
       }
     },
     {
       "id": "ES-humor-6",
       "country": "ES",
       "type": "humor",
-      "topic": "Premios Ondas",
-      "context": "El llamamiento de Jordi Évole ante las elecciones generales: \"Lo han dado todo para que caiga este Gobierno, acordaos de ellos al votar el domingo\"",
+      "topic": "Isco",
+      "context": "Champions, claro que sí",
       "traffic": "200+",
-      "title": "😂 Humor: Premios Ondas",
-      "why": "Se está disparando en búsquedas en España AHORA (200+ búsquedas y subiendo). Lo que ha pasado: «El llamamiento de Jordi Évole ante las elecciones generales: \"Lo han dado todo para que caiga este Gobierno, acordaos de ellos al votar el domingo\"». La gente ya lo está comentando, así que un vídeo de humor se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
-      "script": "🎯 ÁNGULO VIRAL: «El llamamiento de Jordi Évole ante las elecciones generales: \"Lo han dado todo para que caiga este Gobierno, acordaos de ellos al votar el domingo\"». Busca aquí la incoherencia, la exageración o lo absurdo.\n🎬 GANCHO (0-3s): suelta el dato más fuerte a bocajarro — «Resulta que Premios Ondas… y aún no me lo creo.»\n😂 DESARROLLO (3-12s): tu reacción exagerada + imita a los típicos comentarios de redes sobre esto.\n🔥 REMATE (último seg): punchline o giro que invite a discutir (la polémica = más alcance).\n📌 CTA: pregunta que obligue a comentar — «¿Estoy yo solo o…?»",
+      "title": "😂 Humor: Isco",
+      "why": "Se está disparando en búsquedas en España AHORA (200+ búsquedas y subiendo). Lo que ha pasado: «Champions, claro que sí». La gente ya lo está comentando, así que un vídeo de humor se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
+      "script": "🎯 ÁNGULO VIRAL: «Champions, claro que sí». Busca aquí la incoherencia, la exageración o lo absurdo.\n🎬 GANCHO (0-3s): suelta el dato más fuerte a bocajarro — «Resulta que Isco… y aún no me lo creo.»\n😂 DESARROLLO (3-12s): tu reacción exagerada + imita a los típicos comentarios de redes sobre esto.\n🔥 REMATE (último seg): punchline o giro que invite a discutir (la polémica = más alcance).\n📌 CTA: pregunta que obligue a comentar — «¿Estoy yo solo o…?»",
       "source": {
-        "name": "Cadena SER",
-        "url": "https://cadenaser.com/nacional/2026/11/26/el-llamamiento-de-jordi-evole-ante-las-elecciones-generales-lo-han-dado-todo-para-que-caiga-este-gobierno-acordaos-de-ellos-al-votar-el-domingo-cadena-ser/"
+        "name": "ABC",
+        "url": "https://www.abc.es/deportes/alfinaldelapalmera/opinion/mateo-gonzalez-champions-claro-20261128085502-nts.html"
       }
     },
     {
       "id": "ES-pov-7",
       "country": "ES",
       "type": "pov",
-      "topic": "La Voz De Asturias",
-      "context": "Samu Baños analiza su nueva vida en Libia y a los guajes que destaca del Sporting: «El verdadero potencial de Bruno se verá cerca del área, más adelantado»",
-      "traffic": "200+",
-      "title": "🎭 POV: La Voz De Asturias",
-      "why": "Se está disparando en búsquedas en España AHORA (200+ búsquedas y subiendo). Lo que ha pasado: «Samu Baños analiza su nueva vida en Libia y a los guajes que destaca del Sporting: «El verdadero potencial de Bruno se verá cerca del área, más adelantado»». La gente ya lo está comentando, así que un vídeo de POV se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
-      "script": "🎯 ÁNGULO VIRAL: ponte EN la situación de «Samu Baños analiza su nueva vida en Libia y a los guajes que destaca del Sporting: «El verdadero potencial de Bruno se verá cerca del área, más adelantado»».\n🎬 TEXTO EN PANTALLA: «POV: te enteras de que La Voz De Asturias…»\n🎭 ACTUACIÓN (0-10s): solo gestos y reacción, música in crescendo.\n🔄 GIRO (10-18s): cambia el punto de vista — resulta que tú eras parte de la historia.\n🔥 REMATE: frase final a cámara. Texto: «y así fue como…».",
+      "topic": "Köln – Elversberg",
+      "context": "Liveticker | 1. FC Köln - SV Elversberg 0:0 | 11. Spieltag | Bundesliga 2026/27",
+      "traffic": "100+",
+      "title": "🎭 POV: Köln – Elversberg",
+      "why": "Se está disparando en búsquedas en España AHORA (100+ búsquedas y subiendo). Lo que ha pasado: «Liveticker | 1. FC Köln - SV Elversberg 0:0 | 11. Spieltag | Bundesliga 2026/27». La gente ya lo está comentando, así que un vídeo de POV se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
+      "script": "🎯 ÁNGULO VIRAL: ponte EN la situación de «Liveticker | 1. FC Köln - SV Elversberg 0:0 | 11. Spieltag | Bundesliga 2026/27».\n🎬 TEXTO EN PANTALLA: «POV: te enteras de que Köln – Elversberg…»\n🎭 ACTUACIÓN (0-10s): solo gestos y reacción, música in crescendo.\n🔄 GIRO (10-18s): cambia el punto de vista — resulta que tú eras parte de la historia.\n🔥 REMATE: frase final a cámara. Texto: «y así fue como…».",
       "source": {
-        "name": "La Voz de Asturias",
-        "url": "https://www.lavozdeasturias.es/noticia/sporting1905/2026/11/26/samu-banos-analiza-nueva-vida-libia-guajes-destaca-sporting-verdadero-potencial-bruno-vera-cerca-area-adelantado/00031795728885190746996.htm"
+        "name": "Kicker",
+        "url": "https://www.kicker.de/koeln-gegen-elversberg-2026-bundesliga-5226905/ticker"
       }
     },
     {
       "id": "ES-rap-8",
       "country": "ES",
       "type": "rap",
-      "topic": "Encendido Luces Navidad Zaragoza 2026",
-      "context": "A qué hora se encienden hoy las luces de Navidad de Zaragoza: calles iluminadas, dónde están los árboles y los belenes",
-      "traffic": "200+",
-      "title": "🎤 Rap: Encendido Luces Navidad Zaragoza 2026",
-      "why": "Se está disparando en búsquedas en España AHORA (200+ búsquedas y subiendo). Lo que ha pasado: «A qué hora se encienden hoy las luces de Navidad de Zaragoza: calles iluminadas, dónde están los árboles y los belenes». La gente ya lo está comentando, así que un vídeo de rap se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
-      "script": "🎯 ÁNGULO VIRAL: convierte «A qué hora se encienden hoy las luces de Navidad de Zaragoza: calles iluminadas, dónde están los árboles y los belenes» en barras con punchlines.\n🎤 ESTRIBILLO (2 líneas pegadizas) sobre Encendido Luces Navidad Zaragoza 2026.\n🎶 ESTROFA (6-8 barras): cuenta la movida con rimas internas y nombres propios.\n🔥 PUNCHLINE final: el remate más fuerte en el último segundo (que haga loop).\n🎚️ BEAT: tempo medio-alto, deja huecos para los gestos.",
+      "topic": "Hamburg Vs Bayern",
+      "context": "Blog: Bayern press conference before the match at HSV",
+      "traffic": "100+",
+      "title": "🎤 Rap: Hamburg Vs Bayern",
+      "why": "Se está disparando en búsquedas en España AHORA (100+ búsquedas y subiendo). Lo que ha pasado: «Blog: Bayern press conference before the match at HSV». La gente ya lo está comentando, así que un vídeo de rap se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
+      "script": "🎯 ÁNGULO VIRAL: convierte «Blog: Bayern press conference before the match at HSV» en barras con punchlines.\n🎤 ESTRIBILLO (2 líneas pegadizas) sobre Hamburg Vs Bayern.\n🎶 ESTROFA (6-8 barras): cuenta la movida con rimas internas y nombres propios.\n🔥 PUNCHLINE final: el remate más fuerte en el último segundo (que haga loop).\n🎚️ BEAT: tempo medio-alto, deja huecos para los gestos.",
       "source": {
-        "name": "ABC",
-        "url": "https://www.abc.es/espana/aragon/hora-encienden-hoy-luces-navidad-zaragoza-calles-20261127050000-nt.html"
+        "name": "FC Bayern",
+        "url": "https://fcbayern.com/en/news/2026/11/live-blog-fc-bayern-press-conference-before-bundesliga-match-at-hamburg"
       }
     },
     {
       "id": "ES-humor-9",
       "country": "ES",
       "type": "humor",
-      "topic": "Sap Se",
-      "context": "SAP confirma un incidente de seguridad informática y toma medidas de protección",
+      "topic": "Beñat San José",
+      "context": "Los elogios de Beñat San José a la plantilla del Betis: «Tiene para hacer dos onces titulares»",
       "traffic": "100+",
-      "title": "😂 Humor: Sap Se",
-      "why": "Se está disparando en búsquedas en España AHORA (100+ búsquedas y subiendo). Lo que ha pasado: «SAP confirma un incidente de seguridad informática y toma medidas de protección». La gente ya lo está comentando, así que un vídeo de humor se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
-      "script": "🎯 ÁNGULO VIRAL: «SAP confirma un incidente de seguridad informática y toma medidas de protección». Busca aquí la incoherencia, la exageración o lo absurdo.\n🎬 GANCHO (0-3s): suelta el dato más fuerte a bocajarro — «Resulta que Sap Se… y aún no me lo creo.»\n😂 DESARROLLO (3-12s): tu reacción exagerada + imita a los típicos comentarios de redes sobre esto.\n🔥 REMATE (último seg): punchline o giro que invite a discutir (la polémica = más alcance).\n📌 CTA: pregunta que obligue a comentar — «¿Estoy yo solo o…?»",
+      "title": "😂 Humor: Beñat San José",
+      "why": "Se está disparando en búsquedas en España AHORA (100+ búsquedas y subiendo). Lo que ha pasado: «Los elogios de Beñat San José a la plantilla del Betis: «Tiene para hacer dos onces titulares»». La gente ya lo está comentando, así que un vídeo de humor se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
+      "script": "🎯 ÁNGULO VIRAL: «Los elogios de Beñat San José a la plantilla del Betis: «Tiene para hacer dos onces titulares»». Busca aquí la incoherencia, la exageración o lo absurdo.\n🎬 GANCHO (0-3s): suelta el dato más fuerte a bocajarro — «Resulta que Beñat San José… y aún no me lo creo.»\n😂 DESARROLLO (3-12s): tu reacción exagerada + imita a los típicos comentarios de redes sobre esto.\n🔥 REMATE (último seg): punchline o giro que invite a discutir (la polémica = más alcance).\n📌 CTA: pregunta que obligue a comentar — «¿Estoy yo solo o…?»",
       "source": {
-        "name": "SWI swissinfo.ch",
-        "url": "https://www.swissinfo.ch/spa/sap-confirma-un-incidente-de-seguridad-inform%C3%A1tica-y-toma-medidas-de-protecci%C3%B3n/92448396"
+        "name": "ABC",
+        "url": "https://www.abc.es/deportes/alfinaldelapalmera/noticias-betis/elogios-benat-san-jose-plantilla-betis-dos-20261126192448-nts.html"
       }
     },
     {
       "id": "US-humor-10",
       "country": "US",
       "type": "humor",
-      "topic": "Ms State Vs Ole Miss",
-      "context": "How to watch Mississippi State vs Ole Miss: Live stream NCAA College Football, TV channel",
-      "traffic": "20000+",
-      "title": "😂 Humor: Ms State Vs Ole Miss",
-      "why": "Se está disparando en búsquedas en Estados Unidos AHORA (20000+ búsquedas y subiendo). Lo que ha pasado: «How to watch Mississippi State vs Ole Miss: Live stream NCAA College Football, TV channel». La gente ya lo está comentando, así que un vídeo de humor se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
-      "script": "🎯 ÁNGULO VIRAL: «How to watch Mississippi State vs Ole Miss: Live stream NCAA College Football, TV channel». Busca aquí la incoherencia, la exageración o lo absurdo.\n🎬 GANCHO (0-3s): suelta el dato más fuerte a bocajarro — «Resulta que Ms State Vs Ole Miss… y aún no me lo creo.»\n😂 DESARROLLO (3-12s): tu reacción exagerada + imita a los típicos comentarios de redes sobre esto.\n🔥 REMATE (último seg): punchline o giro que invite a discutir (la polémica = más alcance).\n📌 CTA: pregunta que obligue a comentar — «¿Estoy yo solo o…?»",
+      "topic": "Wake Forest Football",
+      "context": "Little Richard's Barbecue in Winston-Salem to serve as Guest Chef for ESPN's College GameDay",
+      "traffic": "5000+",
+      "title": "😂 Humor: Wake Forest Football",
+      "why": "Se está disparando en búsquedas en Estados Unidos AHORA (5000+ búsquedas y subiendo). Lo que ha pasado: «Little Richard's Barbecue in Winston-Salem to serve as Guest Chef for ESPN's College GameDay». La gente ya lo está comentando, así que un vídeo de humor se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
+      "script": "🎯 ÁNGULO VIRAL: «Little Richard's Barbecue in Winston-Salem to serve as Guest Chef for ESPN's College GameDay». Busca aquí la incoherencia, la exageración o lo absurdo.\n🎬 GANCHO (0-3s): suelta el dato más fuerte a bocajarro — «Resulta que Wake Forest Football… y aún no me lo creo.»\n😂 DESARROLLO (3-12s): tu reacción exagerada + imita a los típicos comentarios de redes sobre esto.\n🔥 REMATE (último seg): punchline o giro que invite a discutir (la polémica = más alcance).\n📌 CTA: pregunta que obligue a comentar — «¿Estoy yo solo o…?»",
       "source": {
-        "name": "Yahoo Sports",
-        "url": "https://sports.yahoo.com/college-football/articles/watch-mississippi-state-vs-ole-160000150.html"
+        "name": "wfmynews2.com",
+        "url": "https://www.wfmynews2.com/article/life/food/little-richards-barbecue-in-winston-salem-to-serve-as-guest-chef-for-espns-college-gameday-nc/83-7316c814-d715-49da-aafa-0900adef4391"
       }
     },
     {
       "id": "US-pov-11",
       "country": "US",
       "type": "pov",
-      "topic": "Parker Washington",
-      "context": "Jaguars WR Parker Washington (shoulder) is 'week-to-week'",
-      "traffic": "10000+",
-      "title": "🎭 POV: Parker Washington",
-      "why": "Se está disparando en búsquedas en Estados Unidos AHORA (10000+ búsquedas y subiendo). Lo que ha pasado: «Jaguars WR Parker Washington (shoulder) is 'week-to-week'». La gente ya lo está comentando, así que un vídeo de POV se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
-      "script": "🎯 ÁNGULO VIRAL: ponte EN la situación de «Jaguars WR Parker Washington (shoulder) is 'week-to-week'».\n🎬 TEXTO EN PANTALLA: «POV: te enteras de que Parker Washington…»\n🎭 ACTUACIÓN (0-10s): solo gestos y reacción, música in crescendo.\n🔄 GIRO (10-18s): cambia el punto de vista — resulta que tú eras parte de la historia.\n🔥 REMATE: frase final a cámara. Texto: «y así fue como…».",
+      "topic": "Harry Potter Tv Series",
+      "context": "HBO's Harry Potter Season 1's Major Location Unveiled In Sneak Peek",
+      "traffic": "1000+",
+      "title": "🎭 POV: Harry Potter Tv Series",
+      "why": "Se está disparando en búsquedas en Estados Unidos AHORA (1000+ búsquedas y subiendo). Lo que ha pasado: «HBO's Harry Potter Season 1's Major Location Unveiled In Sneak Peek». La gente ya lo está comentando, así que un vídeo de POV se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
+      "script": "🎯 ÁNGULO VIRAL: ponte EN la situación de «HBO's Harry Potter Season 1's Major Location Unveiled In Sneak Peek».\n🎬 TEXTO EN PANTALLA: «POV: te enteras de que Harry Potter Tv Series…»\n🎭 ACTUACIÓN (0-10s): solo gestos y reacción, música in crescendo.\n🔄 GIRO (10-18s): cambia el punto de vista — resulta que tú eras parte de la historia.\n🔥 REMATE: frase final a cámara. Texto: «y así fue como…».",
       "source": {
-        "name": "ESPN",
-        "url": "https://www.espn.com/nfl/story/_/id/50612050/jaguars-wr-parker-washington-shoulder-week-week"
+        "name": "ScreenRant",
+        "url": "https://screenrant.com/harry-potter-season-1-gringott-bank-hbo-images/"
       }
     },
     {
       "id": "US-rap-12",
       "country": "US",
       "type": "rap",
-      "topic": "Gta Vi Pc Port",
-      "context": "Unauthorized 'GTA 6' PC port shut down by Rockstar Games' parent company",
-      "traffic": "2000+",
-      "title": "🎤 Rap: Gta Vi Pc Port",
-      "why": "Se está disparando en búsquedas en Estados Unidos AHORA (2000+ búsquedas y subiendo). Lo que ha pasado: «Unauthorized 'GTA 6' PC port shut down by Rockstar Games' parent company». La gente ya lo está comentando, así que un vídeo de rap se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
-      "script": "🎯 ÁNGULO VIRAL: convierte «Unauthorized 'GTA 6' PC port shut down by Rockstar Games' parent company» en barras con punchlines.\n🎤 ESTRIBILLO (2 líneas pegadizas) sobre Gta Vi Pc Port.\n🎶 ESTROFA (6-8 barras): cuenta la movida con rimas internas y nombres propios.\n🔥 PUNCHLINE final: el remate más fuerte en el último segundo (que haga loop).\n🎚️ BEAT: tempo medio-alto, deja huecos para los gestos.",
+      "topic": "Canada–united States Border",
+      "context": "Canada To Change Border Entry Rules for Thousands of Americans In Days",
+      "traffic": "500+",
+      "title": "🎤 Rap: Canada–united States Border",
+      "why": "Se está disparando en búsquedas en Estados Unidos AHORA (500+ búsquedas y subiendo). Lo que ha pasado: «Canada To Change Border Entry Rules for Thousands of Americans In Days». La gente ya lo está comentando, así que un vídeo de rap se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
+      "script": "🎯 ÁNGULO VIRAL: convierte «Canada To Change Border Entry Rules for Thousands of Americans In Days» en barras con punchlines.\n🎤 ESTRIBILLO (2 líneas pegadizas) sobre Canada–united States Border.\n🎶 ESTROFA (6-8 barras): cuenta la movida con rimas internas y nombres propios.\n🔥 PUNCHLINE final: el remate más fuerte en el último segundo (que haga loop).\n🎚️ BEAT: tempo medio-alto, deja huecos para los gestos.",
       "source": {
-        "name": "Mashable",
-        "url": "https://mashable.com/tech/gta-6-pc-port-project-shut-down-by-take-two"
+        "name": "Newsweek",
+        "url": "https://www.newsweek.com/canada-change-border-entry-rules-americans-12775451"
       }
     },
     {
       "id": "US-humor-13",
       "country": "US",
       "type": "humor",
-      "topic": "Tulsa Vs Utsa",
-      "context": "Tulsa vs UTSA Prediction, Pick, NCAAF Odds for Friday, Nov. 27",
-      "traffic": "1000+",
-      "title": "😂 Humor: Tulsa Vs Utsa",
-      "why": "Se está disparando en búsquedas en Estados Unidos AHORA (1000+ búsquedas y subiendo). Lo que ha pasado: «Tulsa vs UTSA Prediction, Pick, NCAAF Odds for Friday, Nov. 27». La gente ya lo está comentando, así que un vídeo de humor se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
-      "script": "🎯 ÁNGULO VIRAL: «Tulsa vs UTSA Prediction, Pick, NCAAF Odds for Friday, Nov. 27». Busca aquí la incoherencia, la exageración o lo absurdo.\n🎬 GANCHO (0-3s): suelta el dato más fuerte a bocajarro — «Resulta que Tulsa Vs Utsa… y aún no me lo creo.»\n😂 DESARROLLO (3-12s): tu reacción exagerada + imita a los típicos comentarios de redes sobre esto.\n🔥 REMATE (último seg): punchline o giro que invite a discutir (la polémica = más alcance).\n📌 CTA: pregunta que obligue a comentar — «¿Estoy yo solo o…?»",
+      "topic": "Gio Lopez",
+      "context": "Gio Lopez Headlines Wake Forest's Week 12 Honors",
+      "traffic": "500+",
+      "title": "😂 Humor: Gio Lopez",
+      "why": "Se está disparando en búsquedas en Estados Unidos AHORA (500+ búsquedas y subiendo). Lo que ha pasado: «Gio Lopez Headlines Wake Forest's Week 12 Honors». La gente ya lo está comentando, así que un vídeo de humor se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
+      "script": "🎯 ÁNGULO VIRAL: «Gio Lopez Headlines Wake Forest's Week 12 Honors». Busca aquí la incoherencia, la exageración o lo absurdo.\n🎬 GANCHO (0-3s): suelta el dato más fuerte a bocajarro — «Resulta que Gio Lopez… y aún no me lo creo.»\n😂 DESARROLLO (3-12s): tu reacción exagerada + imita a los típicos comentarios de redes sobre esto.\n🔥 REMATE (último seg): punchline o giro que invite a discutir (la polémica = más alcance).\n📌 CTA: pregunta que obligue a comentar — «¿Estoy yo solo o…?»",
       "source": {
         "name": "Yahoo Sports",
-        "url": "https://sports.yahoo.com/college-football/articles/tulsa-vs-utsa-prediction-pick-112519805.html"
+        "url": "https://sports.yahoo.com/college-football/articles/gio-lopez-headlines-wake-forests-021123994.html"
       }
     },
     {
       "id": "US-pov-14",
       "country": "US",
       "type": "pov",
-      "topic": "Virginia Vs Xavier",
-      "context": "No. 2 Virginia vs Xavier: Game Preview and Final Score Prediction",
-      "traffic": "1000+",
-      "title": "🎭 POV: Virginia Vs Xavier",
-      "why": "Se está disparando en búsquedas en Estados Unidos AHORA (1000+ búsquedas y subiendo). Lo que ha pasado: «No. 2 Virginia vs Xavier: Game Preview and Final Score Prediction». La gente ya lo está comentando, así que un vídeo de POV se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
-      "script": "🎯 ÁNGULO VIRAL: ponte EN la situación de «No. 2 Virginia vs Xavier: Game Preview and Final Score Prediction».\n🎬 TEXTO EN PANTALLA: «POV: te enteras de que Virginia Vs Xavier…»\n🎭 ACTUACIÓN (0-10s): solo gestos y reacción, música in crescendo.\n🔄 GIRO (10-18s): cambia el punto de vista — resulta que tú eras parte de la historia.\n🔥 REMATE: frase final a cámara. Texto: «y así fue como…».",
+      "topic": "Universal Studios Orlando",
+      "context": "5 Changes Confirmed for Universal Theme Parks in 2027",
+      "traffic": "500+",
+      "title": "🎭 POV: Universal Studios Orlando",
+      "why": "Se está disparando en búsquedas en Estados Unidos AHORA (500+ búsquedas y subiendo). Lo que ha pasado: «5 Changes Confirmed for Universal Theme Parks in 2027». La gente ya lo está comentando, así que un vídeo de POV se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
+      "script": "🎯 ÁNGULO VIRAL: ponte EN la situación de «5 Changes Confirmed for Universal Theme Parks in 2027».\n🎬 TEXTO EN PANTALLA: «POV: te enteras de que Universal Studios Orlando…»\n🎭 ACTUACIÓN (0-10s): solo gestos y reacción, música in crescendo.\n🔄 GIRO (10-18s): cambia el punto de vista — resulta que tú eras parte de la historia.\n🔥 REMATE: frase final a cámara. Texto: «y así fue como…».",
       "source": {
-        "name": "Yahoo Sports",
-        "url": "https://sports.yahoo.com/mens-college-basketball/articles/no-2-virginia-vs-xavier-113000625.html"
+        "name": "AllEars.Net",
+        "url": "https://allears.net/2026/11/26/5-changes-confirmed-for-universal-theme-parks-in-2027/"
       }
     },
     {
       "id": "US-rap-15",
       "country": "US",
       "type": "rap",
-      "topic": "Konstantin Lifschitz",
-      "context": "Konstantin Lifschitz mit 49 gestorben: Angesehener Pianist und beliebter Lehrer",
-      "traffic": "1000+",
-      "title": "🎤 Rap: Konstantin Lifschitz",
-      "why": "Se está disparando en búsquedas en Estados Unidos AHORA (1000+ búsquedas y subiendo). Lo que ha pasado: «Konstantin Lifschitz mit 49 gestorben: Angesehener Pianist und beliebter Lehrer». La gente ya lo está comentando, así que un vídeo de rap se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
-      "script": "🎯 ÁNGULO VIRAL: convierte «Konstantin Lifschitz mit 49 gestorben: Angesehener Pianist und beliebter Lehrer» en barras con punchlines.\n🎤 ESTRIBILLO (2 líneas pegadizas) sobre Konstantin Lifschitz.\n🎶 ESTROFA (6-8 barras): cuenta la movida con rimas internas y nombres propios.\n🔥 PUNCHLINE final: el remate más fuerte en el último segundo (que haga loop).\n🎚️ BEAT: tempo medio-alto, deja huecos para los gestos.",
+      "topic": "Uconn Football",
+      "context": "How to Watch UConn vs. Wyoming: TV Channel, Live Stream, Time",
+      "traffic": "500+",
+      "title": "🎤 Rap: Uconn Football",
+      "why": "Se está disparando en búsquedas en Estados Unidos AHORA (500+ búsquedas y subiendo). Lo que ha pasado: «How to Watch UConn vs. Wyoming: TV Channel, Live Stream, Time». La gente ya lo está comentando, así que un vídeo de rap se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
+      "script": "🎯 ÁNGULO VIRAL: convierte «How to Watch UConn vs. Wyoming: TV Channel, Live Stream, Time» en barras con punchlines.\n🎤 ESTRIBILLO (2 líneas pegadizas) sobre Uconn Football.\n🎶 ESTROFA (6-8 barras): cuenta la movida con rimas internas y nombres propios.\n🔥 PUNCHLINE final: el remate más fuerte en el último segundo (que haga loop).\n🎚️ BEAT: tempo medio-alto, deja huecos para los gestos.",
       "source": {
-        "name": "BR Klassik",
-        "url": "https://www.br-klassik.de/aktuell/news-kritik/pianist-konstantin-lifschitz-gestorben-luzern-100.html"
+        "name": "FOX Sports",
+        "url": "https://www.foxsports.com/stories/college-football/how-to-watch-uconn-vs-wyoming-tv-channel-live-stream-time-nov-28-2026"
       }
     },
     {
       "id": "US-humor-16",
       "country": "US",
       "type": "humor",
-      "topic": "Canelo Álvarez",
-      "context": "Dmitry Bivol exhibe a Canelo Álvarez: no ha recibido oferta para la revancha",
-      "traffic": "1000+",
-      "title": "😂 Humor: Canelo Álvarez",
-      "why": "Se está disparando en búsquedas en Estados Unidos AHORA (1000+ búsquedas y subiendo). Lo que ha pasado: «Dmitry Bivol exhibe a Canelo Álvarez: no ha recibido oferta para la revancha». La gente ya lo está comentando, así que un vídeo de humor se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
-      "script": "🎯 ÁNGULO VIRAL: «Dmitry Bivol exhibe a Canelo Álvarez: no ha recibido oferta para la revancha». Busca aquí la incoherencia, la exageración o lo absurdo.\n🎬 GANCHO (0-3s): suelta el dato más fuerte a bocajarro — «Resulta que Canelo Álvarez… y aún no me lo creo.»\n😂 DESARROLLO (3-12s): tu reacción exagerada + imita a los típicos comentarios de redes sobre esto.\n🔥 REMATE (último seg): punchline o giro que invite a discutir (la polémica = más alcance).\n📌 CTA: pregunta que obligue a comentar — «¿Estoy yo solo o…?»",
+      "topic": "Rockettes",
+      "context": "PETA supporters crash Rockettes Christmas performance",
+      "traffic": "200+",
+      "title": "😂 Humor: Rockettes",
+      "why": "Se está disparando en búsquedas en Estados Unidos AHORA (200+ búsquedas y subiendo). Lo que ha pasado: «PETA supporters crash Rockettes Christmas performance». La gente ya lo está comentando, así que un vídeo de humor se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
+      "script": "🎯 ÁNGULO VIRAL: «PETA supporters crash Rockettes Christmas performance». Busca aquí la incoherencia, la exageración o lo absurdo.\n🎬 GANCHO (0-3s): suelta el dato más fuerte a bocajarro — «Resulta que Rockettes… y aún no me lo creo.»\n😂 DESARROLLO (3-12s): tu reacción exagerada + imita a los típicos comentarios de redes sobre esto.\n🔥 REMATE (último seg): punchline o giro que invite a discutir (la polémica = más alcance).\n📌 CTA: pregunta que obligue a comentar — «¿Estoy yo solo o…?»",
       "source": {
-        "name": "Infobae",
-        "url": "https://www.infobae.com/mexico/deportes/2026/11/27/dmitry-bivol-exhibe-a-canelo-alvarez-no-ha-recibido-oferta-para-la-revancha/"
+        "name": "PIX11",
+        "url": "https://pix11.com/news/peta-supporters-crash-rockettes-christmas-performance/"
       }
     },
     {
       "id": "US-pov-17",
       "country": "US",
       "type": "pov",
-      "topic": "Toledo Vs Ohio",
-      "context": "2026 Week 12 scouting report: Toledo football at Ohio",
-      "traffic": "500+",
-      "title": "🎭 POV: Toledo Vs Ohio",
-      "why": "Se está disparando en búsquedas en Estados Unidos AHORA (500+ búsquedas y subiendo). Lo que ha pasado: «2026 Week 12 scouting report: Toledo football at Ohio». La gente ya lo está comentando, así que un vídeo de POV se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
-      "script": "🎯 ÁNGULO VIRAL: ponte EN la situación de «2026 Week 12 scouting report: Toledo football at Ohio».\n🎬 TEXTO EN PANTALLA: «POV: te enteras de que Toledo Vs Ohio…»\n🎭 ACTUACIÓN (0-10s): solo gestos y reacción, música in crescendo.\n🔄 GIRO (10-18s): cambia el punto de vista — resulta que tú eras parte de la historia.\n🔥 REMATE: frase final a cámara. Texto: «y así fue como…».",
+      "topic": "Meghan, Duchess Of Sussex",
+      "context": "Why Meghan Markle and Prince Harry Waited to Tell Kids Archie, 7, and Lilibet, 5, About Their Royal Heritage",
+      "traffic": "200+",
+      "title": "🎭 POV: Meghan, Duchess Of Sussex",
+      "why": "Se está disparando en búsquedas en Estados Unidos AHORA (200+ búsquedas y subiendo). Lo que ha pasado: «Why Meghan Markle and Prince Harry Waited to Tell Kids Archie, 7, and Lilibet, 5, About Their Royal Heritage». La gente ya lo está comentando, así que un vídeo de POV se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
+      "script": "🎯 ÁNGULO VIRAL: ponte EN la situación de «Why Meghan Markle and Prince Harry Waited to Tell Kids Archie, 7, and Lilibet, 5, About Their Royal Heritage».\n🎬 TEXTO EN PANTALLA: «POV: te enteras de que Meghan, Duchess Of Sussex…»\n🎭 ACTUACIÓN (0-10s): solo gestos y reacción, música in crescendo.\n🔄 GIRO (10-18s): cambia el punto de vista — resulta que tú eras parte de la historia.\n🔥 REMATE: frase final a cámara. Texto: «y así fue como…».",
       "source": {
-        "name": "Toledo Blade",
-        "url": "https://www.toledoblade.com/sports/ut/2026/11/25/2026-week-12-scouting-report-football-ohio/stories/20261125025"
+        "name": "InStyle",
+        "url": "https://www.instyle.com/prince-harry-meghan-markle-plan-to-tell-archie-lilibet-about-royal-family-12238918"
       }
     },
     {
       "id": "US-rap-18",
       "country": "US",
       "type": "rap",
-      "topic": "Tear Gas",
-      "context": "Thousands of girls and women report bleeding and miscarriages after French police use of teargas",
-      "traffic": "500+",
-      "title": "🎤 Rap: Tear Gas",
-      "why": "Se está disparando en búsquedas en Estados Unidos AHORA (500+ búsquedas y subiendo). Lo que ha pasado: «Thousands of girls and women report bleeding and miscarriages after French police use of teargas». La gente ya lo está comentando, así que un vídeo de rap se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
-      "script": "🎯 ÁNGULO VIRAL: convierte «Thousands of girls and women report bleeding and miscarriages after French police use of teargas» en barras con punchlines.\n🎤 ESTRIBILLO (2 líneas pegadizas) sobre Tear Gas.\n🎶 ESTROFA (6-8 barras): cuenta la movida con rimas internas y nombres propios.\n🔥 PUNCHLINE final: el remate más fuerte en el último segundo (que haga loop).\n🎚️ BEAT: tempo medio-alto, deja huecos para los gestos.",
+      "topic": "James Garner",
+      "context": "An Original South Park Star Had A Recurring Role On James Garner's The Rockford Files",
+      "traffic": "200+",
+      "title": "🎤 Rap: James Garner",
+      "why": "Se está disparando en búsquedas en Estados Unidos AHORA (200+ búsquedas y subiendo). Lo que ha pasado: «An Original South Park Star Had A Recurring Role On James Garner's The Rockford Files». La gente ya lo está comentando, así que un vídeo de rap se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
+      "script": "🎯 ÁNGULO VIRAL: convierte «An Original South Park Star Had A Recurring Role On James Garner's The Rockford Files» en barras con punchlines.\n🎤 ESTRIBILLO (2 líneas pegadizas) sobre James Garner.\n🎶 ESTROFA (6-8 barras): cuenta la movida con rimas internas y nombres propios.\n🔥 PUNCHLINE final: el remate más fuerte en el último segundo (que haga loop).\n🎚️ BEAT: tempo medio-alto, deja huecos para los gestos.",
       "source": {
-        "name": "The Guardian",
-        "url": "https://www.theguardian.com/global-development/2026/nov/27/thousands-of-girls-and-women-report-bleeding-and-miscarriages-after-french-police-use-of-teargas"
+        "name": "TVLine",
+        "url": "https://www.tvline.com/2326971/south-park-star-recurring-role-james-garner-rockford-files-isaac-hayes/"
       }
     },
     {
       "id": "US-humor-19",
       "country": "US",
       "type": "humor",
-      "topic": "Cfb Games Today",
-      "context": "Are college football games on today? Time, TV, streaming for Black Friday schedule",
+      "topic": "New Harry Potter Series",
+      "context": "New Harry Potter Book Officially Confirmed for 2027",
       "traffic": "200+",
-      "title": "😂 Humor: Cfb Games Today",
-      "why": "Se está disparando en búsquedas en Estados Unidos AHORA (200+ búsquedas y subiendo). Lo que ha pasado: «Are college football games on today? Time, TV, streaming for Black Friday schedule». La gente ya lo está comentando, así que un vídeo de humor se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
-      "script": "🎯 ÁNGULO VIRAL: «Are college football games on today? Time, TV, streaming for Black Friday schedule». Busca aquí la incoherencia, la exageración o lo absurdo.\n🎬 GANCHO (0-3s): suelta el dato más fuerte a bocajarro — «Resulta que Cfb Games Today… y aún no me lo creo.»\n😂 DESARROLLO (3-12s): tu reacción exagerada + imita a los típicos comentarios de redes sobre esto.\n🔥 REMATE (último seg): punchline o giro que invite a discutir (la polémica = más alcance).\n📌 CTA: pregunta que obligue a comentar — «¿Estoy yo solo o…?»",
+      "title": "😂 Humor: New Harry Potter Series",
+      "why": "Se está disparando en búsquedas en Estados Unidos AHORA (200+ búsquedas y subiendo). Lo que ha pasado: «New Harry Potter Book Officially Confirmed for 2027». La gente ya lo está comentando, así que un vídeo de humor se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
+      "script": "🎯 ÁNGULO VIRAL: «New Harry Potter Book Officially Confirmed for 2027». Busca aquí la incoherencia, la exageración o lo absurdo.\n🎬 GANCHO (0-3s): suelta el dato más fuerte a bocajarro — «Resulta que New Harry Potter Series… y aún no me lo creo.»\n😂 DESARROLLO (3-12s): tu reacción exagerada + imita a los típicos comentarios de redes sobre esto.\n🔥 REMATE (último seg): punchline o giro que invite a discutir (la polémica = más alcance).\n📌 CTA: pregunta que obligue a comentar — «¿Estoy yo solo o…?»",
       "source": {
-        "name": "Yahoo Sports",
-        "url": "https://sports.yahoo.com/college-football/articles/college-football-games-today-time-110502787.html"
+        "name": "Comic Book Resources",
+        "url": "https://www.cbr.com/harry-potter-art-revised-expanded-book-january-2027/"
       }
     }
   ]
