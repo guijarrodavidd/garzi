@@ -1,6 +1,6 @@
 // Generado automáticamente cada día. No editar a mano.
 window.GARZI_DATA = {
-  "updatedAt": "2026-12-22T13:44:59.488Z",
+  "updatedAt": "2026-12-23T13:26:42.067Z",
   "countries": {
     "ES": "España",
     "US": "Estados Unidos"
@@ -10,300 +10,300 @@ window.GARZI_DATA = {
       "id": "ES-humor-0",
       "country": "ES",
       "type": "humor",
-      "topic": "Comunidad Valenciana",
-      "context": "El Constitucional suspende temporalmente la “prioridad nacional” en vivienda y ayudas sociales acordada por PP y Vox en Valencia",
-      "traffic": "2000+",
-      "title": "😂 Humor: Comunidad Valenciana",
-      "why": "Se está disparando en búsquedas en España AHORA (2000+ búsquedas y subiendo). Lo que ha pasado: «El Constitucional suspende temporalmente la “prioridad nacional” en vivienda y ayudas sociales acordada por PP y Vox en Valencia». La gente ya lo está comentando, así que un vídeo de humor se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
-      "script": "🎯 ÁNGULO VIRAL: «El Constitucional suspende temporalmente la “prioridad nacional” en vivienda y ayudas sociales acordada por PP y Vox en Valencia». Busca aquí la incoherencia, la exageración o lo absurdo.\n🎬 GANCHO (0-3s): suelta el dato más fuerte a bocajarro — «Resulta que Comunidad Valenciana… y aún no me lo creo.»\n😂 DESARROLLO (3-12s): tu reacción exagerada + imita a los típicos comentarios de redes sobre esto.\n🔥 REMATE (último seg): punchline o giro que invite a discutir (la polémica = más alcance).\n📌 CTA: pregunta que obligue a comentar — «¿Estoy yo solo o…?»",
+      "topic": "Blanca Romero",
+      "context": "Blanca Romero lanza un órdago a Quique Sánchez Flores: “O hay boda o no le veo en mi vida”",
+      "traffic": "5000+",
+      "title": "😂 Humor: Blanca Romero",
+      "why": "Se está disparando en búsquedas en España AHORA (5000+ búsquedas y subiendo). Lo que ha pasado: «Blanca Romero lanza un órdago a Quique Sánchez Flores: “O hay boda o no le veo en mi vida”». La gente ya lo está comentando, así que un vídeo de humor se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
+      "script": "🎯 ÁNGULO VIRAL: «Blanca Romero lanza un órdago a Quique Sánchez Flores: “O hay boda o no le veo en mi vida”». Busca aquí la incoherencia, la exageración o lo absurdo.\n🎬 GANCHO (0-3s): suelta el dato más fuerte a bocajarro — «Resulta que Blanca Romero… y aún no me lo creo.»\n😂 DESARROLLO (3-12s): tu reacción exagerada + imita a los típicos comentarios de redes sobre esto.\n🔥 REMATE (último seg): punchline o giro que invite a discutir (la polémica = más alcance).\n📌 CTA: pregunta que obligue a comentar — «¿Estoy yo solo o…?»",
       "source": {
-        "name": "EL PAÍS",
-        "url": "https://elpais.com/espana/2026-12-22/el-constitucional-admite-el-recurso-a-la-ley-valenciana-que-recoge-la-prioridad-nacional.html"
+        "name": "Diario AS",
+        "url": "https://as.com/tikitakas/famosos/blanca-romero-lanza-un-ordago-a-quique-sanchez-flores-o-hay-boda-o-no-le-veo-en-mi-vida-f202612-n/"
       }
     },
     {
       "id": "ES-pov-1",
       "country": "ES",
       "type": "pov",
-      "topic": "Viento",
-      "context": "Catalunya, en alerta por fuertes vientos y olas de más de cuatro metros a las puertas de la Navidad",
-      "traffic": "1000+",
-      "title": "🎭 POV: Viento",
-      "why": "Se está disparando en búsquedas en España AHORA (1000+ búsquedas y subiendo). Lo que ha pasado: «Catalunya, en alerta por fuertes vientos y olas de más de cuatro metros a las puertas de la Navidad». La gente ya lo está comentando, así que un vídeo de POV se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
-      "script": "🎯 ÁNGULO VIRAL: ponte EN la situación de «Catalunya, en alerta por fuertes vientos y olas de más de cuatro metros a las puertas de la Navidad».\n🎬 TEXTO EN PANTALLA: «POV: te enteras de que Viento…»\n🎭 ACTUACIÓN (0-10s): solo gestos y reacción, música in crescendo.\n🔄 GIRO (10-18s): cambia el punto de vista — resulta que tú eras parte de la historia.\n🔥 REMATE: frase final a cámara. Texto: «y así fue como…».",
+      "topic": "Superluna",
+      "context": "Cuándo es la luna llena diciembre 2026: a qué hora es y dónde ver hoy la superluna fría, la más grande del año",
+      "traffic": "2000+",
+      "title": "🎭 POV: Superluna",
+      "why": "Se está disparando en búsquedas en España AHORA (2000+ búsquedas y subiendo). Lo que ha pasado: «Cuándo es la luna llena diciembre 2026: a qué hora es y dónde ver hoy la superluna fría, la más grande del año». La gente ya lo está comentando, así que un vídeo de POV se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
+      "script": "🎯 ÁNGULO VIRAL: ponte EN la situación de «Cuándo es la luna llena diciembre 2026: a qué hora es y dónde ver hoy la superluna fría, la más grande del año».\n🎬 TEXTO EN PANTALLA: «POV: te enteras de que Superluna…»\n🎭 ACTUACIÓN (0-10s): solo gestos y reacción, música in crescendo.\n🔄 GIRO (10-18s): cambia el punto de vista — resulta que tú eras parte de la historia.\n🔥 REMATE: frase final a cámara. Texto: «y así fue como…».",
       "source": {
-        "name": "El Periódico",
-        "url": "https://www.elperiodico.com/es/sociedad/20261221/catalunya-alerta-vientos-olas-nochebuena-137713840"
+        "name": "El Mundo",
+        "url": "https://www.elmundo.es/como/2026/12/23/6b2b9e11e85ece011a8b458b.html"
       }
     },
     {
       "id": "ES-rap-2",
       "country": "ES",
       "type": "rap",
-      "topic": "Rafael Nadal",
-      "context": "Nadal to face Shelton as MGM Slam announces 2027 field",
-      "traffic": "1000+",
-      "title": "🎤 Rap: Rafael Nadal",
-      "why": "Se está disparando en búsquedas en España AHORA (1000+ búsquedas y subiendo). Lo que ha pasado: «Nadal to face Shelton as MGM Slam announces 2027 field». La gente ya lo está comentando, así que un vídeo de rap se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
-      "script": "🎯 ÁNGULO VIRAL: convierte «Nadal to face Shelton as MGM Slam announces 2027 field» en barras con punchlines.\n🎤 ESTRIBILLO (2 líneas pegadizas) sobre Rafael Nadal.\n🎶 ESTROFA (6-8 barras): cuenta la movida con rimas internas y nombres propios.\n🔥 PUNCHLINE final: el remate más fuerte en el último segundo (que haga loop).\n🎚️ BEAT: tempo medio-alto, deja huecos para los gestos.",
+      "topic": "José Luis Calama",
+      "context": "Guerra abierta entre la Fiscalía Anticorrupción y el juez Calama: el Ministerio Público solicita que éste deje de instruir el 'caso Zapatero'",
+      "traffic": "2000+",
+      "title": "🎤 Rap: José Luis Calama",
+      "why": "Se está disparando en búsquedas en España AHORA (2000+ búsquedas y subiendo). Lo que ha pasado: «Guerra abierta entre la Fiscalía Anticorrupción y el juez Calama: el Ministerio Público solicita que éste deje de instruir el 'caso Zapatero'». La gente ya lo está comentando, así que un vídeo de rap se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
+      "script": "🎯 ÁNGULO VIRAL: convierte «Guerra abierta entre la Fiscalía Anticorrupción y el juez Calama: el Ministerio Público solicita que éste deje de instruir el 'caso Zapatero'» en barras con punchlines.\n🎤 ESTRIBILLO (2 líneas pegadizas) sobre José Luis Calama.\n🎶 ESTROFA (6-8 barras): cuenta la movida con rimas internas y nombres propios.\n🔥 PUNCHLINE final: el remate más fuerte en el último segundo (que haga loop).\n🎚️ BEAT: tempo medio-alto, deja huecos para los gestos.",
       "source": {
-        "name": "Reuters",
-        "url": "https://www.reuters.com/sports/tennis/nadal-face-shelton-mgm-slam-announces-2027-field-2026-12-21/"
+        "name": "El Mundo",
+        "url": "https://www.elmundo.es/espana/2026/12/23/6b2bb4f8e9cf4a507c8b4575.html"
       }
     },
     {
       "id": "ES-humor-3",
       "country": "ES",
       "type": "humor",
-      "topic": "Ind Vs Sl",
-      "context": "IND vs SL 2026/27, IND vs SL 1st T20I Match Preview - India and Sri Lanka meet in Rajkot mismatch",
-      "traffic": "1000+",
-      "title": "😂 Humor: Ind Vs Sl",
-      "why": "Se está disparando en búsquedas en España AHORA (1000+ búsquedas y subiendo). Lo que ha pasado: «IND vs SL 2026/27, IND vs SL 1st T20I Match Preview - India and Sri Lanka meet in Rajkot mismatch». La gente ya lo está comentando, así que un vídeo de humor se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
-      "script": "🎯 ÁNGULO VIRAL: «IND vs SL 2026/27, IND vs SL 1st T20I Match Preview - India and Sri Lanka meet in Rajkot mismatch». Busca aquí la incoherencia, la exageración o lo absurdo.\n🎬 GANCHO (0-3s): suelta el dato más fuerte a bocajarro — «Resulta que Ind Vs Sl… y aún no me lo creo.»\n😂 DESARROLLO (3-12s): tu reacción exagerada + imita a los típicos comentarios de redes sobre esto.\n🔥 REMATE (último seg): punchline o giro que invite a discutir (la polémica = más alcance).\n📌 CTA: pregunta que obligue a comentar — «¿Estoy yo solo o…?»",
+      "topic": "Aeropuerto",
+      "context": "Un jugador del Manresa sufrió un presunto caso de acoso sexual",
+      "traffic": "200+",
+      "title": "😂 Humor: Aeropuerto",
+      "why": "Se está disparando en búsquedas en España AHORA (200+ búsquedas y subiendo). Lo que ha pasado: «Un jugador del Manresa sufrió un presunto caso de acoso sexual». La gente ya lo está comentando, así que un vídeo de humor se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
+      "script": "🎯 ÁNGULO VIRAL: «Un jugador del Manresa sufrió un presunto caso de acoso sexual». Busca aquí la incoherencia, la exageración o lo absurdo.\n🎬 GANCHO (0-3s): suelta el dato más fuerte a bocajarro — «Resulta que Aeropuerto… y aún no me lo creo.»\n😂 DESARROLLO (3-12s): tu reacción exagerada + imita a los típicos comentarios de redes sobre esto.\n🔥 REMATE (último seg): punchline o giro que invite a discutir (la polémica = más alcance).\n📌 CTA: pregunta que obligue a comentar — «¿Estoy yo solo o…?»",
       "source": {
-        "name": "Cricinfo",
-        "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-1st-t20i-1529238/match-preview"
+        "name": "MARCA",
+        "url": "https://www.marca.com/baloncesto/acb/2026/12/23/jugador-manresa-sufrio-presunto-caso-acoso-sexual.html"
       }
     },
     {
       "id": "ES-pov-4",
       "country": "ES",
       "type": "pov",
-      "topic": "Xbox",
-      "context": "Major Xbox outage stops some gamers from logging in and playing games",
-      "traffic": "500+",
-      "title": "🎭 POV: Xbox",
-      "why": "Se está disparando en búsquedas en España AHORA (500+ búsquedas y subiendo). Lo que ha pasado: «Major Xbox outage stops some gamers from logging in and playing games». La gente ya lo está comentando, así que un vídeo de POV se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
-      "script": "🎯 ÁNGULO VIRAL: ponte EN la situación de «Major Xbox outage stops some gamers from logging in and playing games».\n🎬 TEXTO EN PANTALLA: «POV: te enteras de que Xbox…»\n🎭 ACTUACIÓN (0-10s): solo gestos y reacción, música in crescendo.\n🔄 GIRO (10-18s): cambia el punto de vista — resulta que tú eras parte de la historia.\n🔥 REMATE: frase final a cámara. Texto: «y así fue como…».",
+      "topic": "El Periódico",
+      "context": "La portada de EL PERIÓDICO del 23 de diciembre de 2026",
+      "traffic": "200+",
+      "title": "🎭 POV: El Periódico",
+      "why": "Se está disparando en búsquedas en España AHORA (200+ búsquedas y subiendo). Lo que ha pasado: «La portada de EL PERIÓDICO del 23 de diciembre de 2026». La gente ya lo está comentando, así que un vídeo de POV se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
+      "script": "🎯 ÁNGULO VIRAL: ponte EN la situación de «La portada de EL PERIÓDICO del 23 de diciembre de 2026».\n🎬 TEXTO EN PANTALLA: «POV: te enteras de que El Periódico…»\n🎭 ACTUACIÓN (0-10s): solo gestos y reacción, música in crescendo.\n🔄 GIRO (10-18s): cambia el punto de vista — resulta que tú eras parte de la historia.\n🔥 REMATE: frase final a cámara. Texto: «y así fue como…».",
       "source": {
-        "name": "BBC",
-        "url": "https://www.bbc.com/news/articles/cqvggl7ee3j3o"
+        "name": "El Periódico",
+        "url": "https://www.elperiodico.com/es/sociedad/20261222/portada-periodico-23-diciembre-2026-137769040"
       }
     },
     {
       "id": "ES-rap-5",
       "country": "ES",
       "type": "rap",
-      "topic": "Benamaurel",
-      "context": "Antonio celebra en el Teatro Real un quinto premio que ha repartido la suerte por todo su pueblo",
+      "topic": "Etta Eyong",
+      "context": "De rechazar 30 millones por él a no valer en un año ni la cuarta parte",
       "traffic": "200+",
-      "title": "🎤 Rap: Benamaurel",
-      "why": "Se está disparando en búsquedas en España AHORA (200+ búsquedas y subiendo). Lo que ha pasado: «Antonio celebra en el Teatro Real un quinto premio que ha repartido la suerte por todo su pueblo». La gente ya lo está comentando, así que un vídeo de rap se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
-      "script": "🎯 ÁNGULO VIRAL: convierte «Antonio celebra en el Teatro Real un quinto premio que ha repartido la suerte por todo su pueblo» en barras con punchlines.\n🎤 ESTRIBILLO (2 líneas pegadizas) sobre Benamaurel.\n🎶 ESTROFA (6-8 barras): cuenta la movida con rimas internas y nombres propios.\n🔥 PUNCHLINE final: el remate más fuerte en el último segundo (que haga loop).\n🎚️ BEAT: tempo medio-alto, deja huecos para los gestos.",
+      "title": "🎤 Rap: Etta Eyong",
+      "why": "Se está disparando en búsquedas en España AHORA (200+ búsquedas y subiendo). Lo que ha pasado: «De rechazar 30 millones por él a no valer en un año ni la cuarta parte». La gente ya lo está comentando, así que un vídeo de rap se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
+      "script": "🎯 ÁNGULO VIRAL: convierte «De rechazar 30 millones por él a no valer en un año ni la cuarta parte» en barras con punchlines.\n🎤 ESTRIBILLO (2 líneas pegadizas) sobre Etta Eyong.\n🎶 ESTROFA (6-8 barras): cuenta la movida con rimas internas y nombres propios.\n🔥 PUNCHLINE final: el remate más fuerte en el último segundo (que haga loop).\n🎚️ BEAT: tempo medio-alto, deja huecos para los gestos.",
       "source": {
-        "name": "Antena 3",
-        "url": "https://www.antena3.com/programas/espejo-publico/noticias/antonio-celebra-teatro-real-quinto-premio-que-repartido-suerte-todo-pueblo_202612226b2a4213a7447d0a78c7eb0f.html"
+        "name": "Estadio Deportivo",
+        "url": "https://www.estadiodeportivo.com/futbol/levante/de-rechazar-30-millones-por-el-a-no-valer-en-un-ano-ni-la-cuarta-parte-20261223-552812.html"
       }
     },
     {
       "id": "ES-humor-6",
       "country": "ES",
       "type": "humor",
-      "topic": "C. J. Vanston",
-      "context": "C.J. Vanston, Def Leppard and Spinal Tap Collaborator, Dead at 70",
+      "topic": "Gavi",
+      "context": "Pide una foto a Gavi y le dice “Hala Madrid”: tienen que ver su reacción",
       "traffic": "200+",
-      "title": "😂 Humor: C. J. Vanston",
-      "why": "Se está disparando en búsquedas en España AHORA (200+ búsquedas y subiendo). Lo que ha pasado: «C.J. Vanston, Def Leppard and Spinal Tap Collaborator, Dead at 70». La gente ya lo está comentando, así que un vídeo de humor se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
-      "script": "🎯 ÁNGULO VIRAL: «C.J. Vanston, Def Leppard and Spinal Tap Collaborator, Dead at 70». Busca aquí la incoherencia, la exageración o lo absurdo.\n🎬 GANCHO (0-3s): suelta el dato más fuerte a bocajarro — «Resulta que C. J. Vanston… y aún no me lo creo.»\n😂 DESARROLLO (3-12s): tu reacción exagerada + imita a los típicos comentarios de redes sobre esto.\n🔥 REMATE (último seg): punchline o giro que invite a discutir (la polémica = más alcance).\n📌 CTA: pregunta que obligue a comentar — «¿Estoy yo solo o…?»",
+      "title": "😂 Humor: Gavi",
+      "why": "Se está disparando en búsquedas en España AHORA (200+ búsquedas y subiendo). Lo que ha pasado: «Pide una foto a Gavi y le dice “Hala Madrid”: tienen que ver su reacción». La gente ya lo está comentando, así que un vídeo de humor se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
+      "script": "🎯 ÁNGULO VIRAL: «Pide una foto a Gavi y le dice “Hala Madrid”: tienen que ver su reacción». Busca aquí la incoherencia, la exageración o lo absurdo.\n🎬 GANCHO (0-3s): suelta el dato más fuerte a bocajarro — «Resulta que Gavi… y aún no me lo creo.»\n😂 DESARROLLO (3-12s): tu reacción exagerada + imita a los típicos comentarios de redes sobre esto.\n🔥 REMATE (último seg): punchline o giro que invite a discutir (la polémica = más alcance).\n📌 CTA: pregunta que obligue a comentar — «¿Estoy yo solo o…?»",
       "source": {
-        "name": "Ultimate Classic Rock",
-        "url": "https://ultimateclassicrock.com/c-j-vanston-def-leppard-spinal-tap-dead/"
+        "name": "Diario AS",
+        "url": "https://as.com/tikitakas/videos/pide-una-foto-a-gavi-y-le-dice-hala-madrid-tienen-que-ver-su-reaccion-f202612-v/"
       }
     },
     {
-      "id": "ES-humor-7",
-      "country": "ES",
-      "type": "humor",
-      "topic": "Loteriasyapuestas",
-      "context": "Así es Jesús Huerta, presidente de Loterías y Apuestas del Estado: su trayectoria, su vínculo con María Jesús Montero, varios escándalos, su patrimonio y su sueldo público (el más alto de España)",
-      "traffic": "100+",
-      "title": "😂 Humor: Loteriasyapuestas",
-      "why": "Se está disparando en búsquedas en España AHORA (100+ búsquedas y subiendo). Lo que ha pasado: «Así es Jesús Huerta, presidente de Loterías y Apuestas del Estado: su trayectoria, su vínculo con María Jesús Montero, varios escándalos, su patrimonio y su sueldo público (el más alto de España)». La gente ya lo está comentando, así que un vídeo de humor se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
-      "script": "🎯 ÁNGULO VIRAL: «Así es Jesús Huerta, presidente de Loterías y Apuestas del Estado: su trayectoria, su vínculo con María Jesús Montero, varios escándalos, su patrimonio y su sueldo público (el más alto de España)». Busca aquí la incoherencia, la exageración o lo absurdo.\n🎬 GANCHO (0-3s): suelta el dato más fuerte a bocajarro — «Resulta que Loteriasyapuestas… y aún no me lo creo.»\n😂 DESARROLLO (3-12s): tu reacción exagerada + imita a los típicos comentarios de redes sobre esto.\n🔥 REMATE (último seg): punchline o giro que invite a discutir (la polémica = más alcance).\n📌 CTA: pregunta que obligue a comentar — «¿Estoy yo solo o…?»",
-      "source": {
-        "name": "Vozpopuli",
-        "url": "https://www.vozpopuli.com/dolcevita/asi-es-jesus-huerta-presidente-de-loterias-y-apuestas-del-estado-su-trayectoria-su-vinculo-con-maria-jesus-montero-varios-escandalos-su-patrimonio-y-su-sueldo-publico-el-mas-alto-de-espana.html"
-      }
-    },
-    {
-      "id": "ES-pov-8",
+      "id": "ES-pov-7",
       "country": "ES",
       "type": "pov",
-      "topic": "Raúl Guillermo Rodríguez Castro",
-      "context": "La presión de EE.UU. abre las primeras grietas en el régimen cubano",
+      "topic": "Castilla Y León",
+      "context": "",
       "traffic": "100+",
-      "title": "🎭 POV: Raúl Guillermo Rodríguez Castro",
-      "why": "Se está disparando en búsquedas en España AHORA (100+ búsquedas y subiendo). Lo que ha pasado: «La presión de EE.UU. abre las primeras grietas en el régimen cubano». La gente ya lo está comentando, así que un vídeo de POV se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
-      "script": "🎯 ÁNGULO VIRAL: ponte EN la situación de «La presión de EE.UU. abre las primeras grietas en el régimen cubano».\n🎬 TEXTO EN PANTALLA: «POV: te enteras de que Raúl Guillermo Rodríguez Castro…»\n🎭 ACTUACIÓN (0-10s): solo gestos y reacción, música in crescendo.\n🔄 GIRO (10-18s): cambia el punto de vista — resulta que tú eras parte de la historia.\n🔥 REMATE: frase final a cámara. Texto: «y así fue como…».",
+      "title": "🎭 POV: Castilla Y León",
+      "why": "Se está disparando en búsquedas en España AHORA (100+ búsquedas y subiendo). La gente ya lo está comentando, así que un vídeo de POV se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
+      "script": "🎯 ÁNGULO VIRAL: ponte EN la situación de «el tema de Castilla Y León».\n🎬 TEXTO EN PANTALLA: «POV: te enteras de que Castilla Y León…»\n🎭 ACTUACIÓN (0-10s): solo gestos y reacción, música in crescendo.\n🔄 GIRO (10-18s): cambia el punto de vista — resulta que tú eras parte de la historia.\n🔥 REMATE: frase final a cámara. Texto: «y así fue como…».",
       "source": {
-        "name": "ABC",
-        "url": "https://www.abc.es/internacional/presion-eeuu-abre-primeras-grietas-regimen-cubano-20261222012044-nt.html"
+        "name": "Google Trends",
+        "url": "https://www.google.com/search?q=castilla%20y%20le%C3%B3n"
       }
     },
     {
-      "id": "ES-rap-9",
+      "id": "ES-rap-8",
       "country": "ES",
       "type": "rap",
-      "topic": "Asalto Aéreo",
-      "context": "Tropas de élite españolas y francesas realizan en Huesca un simulacro de toma de un aeropuerto mediante un asalto aéreo con helicópteros",
+      "topic": "Estadio",
+      "context": "Así es el estadio que Bukele quiere inaugurar con el Barça: 50.000 asientos, zonas VVIP y pagado por China",
       "traffic": "100+",
-      "title": "🎤 Rap: Asalto Aéreo",
-      "why": "Se está disparando en búsquedas en España AHORA (100+ búsquedas y subiendo). Lo que ha pasado: «Tropas de élite españolas y francesas realizan en Huesca un simulacro de toma de un aeropuerto mediante un asalto aéreo con helicópteros». La gente ya lo está comentando, así que un vídeo de rap se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
-      "script": "🎯 ÁNGULO VIRAL: convierte «Tropas de élite españolas y francesas realizan en Huesca un simulacro de toma de un aeropuerto mediante un asalto aéreo con helicópteros» en barras con punchlines.\n🎤 ESTRIBILLO (2 líneas pegadizas) sobre Asalto Aéreo.\n🎶 ESTROFA (6-8 barras): cuenta la movida con rimas internas y nombres propios.\n🔥 PUNCHLINE final: el remate más fuerte en el último segundo (que haga loop).\n🎚️ BEAT: tempo medio-alto, deja huecos para los gestos.",
+      "title": "🎤 Rap: Estadio",
+      "why": "Se está disparando en búsquedas en España AHORA (100+ búsquedas y subiendo). Lo que ha pasado: «Así es el estadio que Bukele quiere inaugurar con el Barça: 50.000 asientos, zonas VVIP y pagado por China». La gente ya lo está comentando, así que un vídeo de rap se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
+      "script": "🎯 ÁNGULO VIRAL: convierte «Así es el estadio que Bukele quiere inaugurar con el Barça: 50.000 asientos, zonas VVIP y pagado por China» en barras con punchlines.\n🎤 ESTRIBILLO (2 líneas pegadizas) sobre Estadio.\n🎶 ESTROFA (6-8 barras): cuenta la movida con rimas internas y nombres propios.\n🔥 PUNCHLINE final: el remate más fuerte en el último segundo (que haga loop).\n🎚️ BEAT: tempo medio-alto, deja huecos para los gestos.",
       "source": {
-        "name": "Infodefensa",
-        "url": "https://www.infodefensa.com/texto-diario/mostrar/6140315/tropas-elite-espanolas-francesas-realizan-huesca-simulacro-toma-aeropuerto-mediante-asalto-aereo-helicopteros"
+        "name": "SPORT",
+        "url": "https://www.sport.es/es/noticias/barca/estadio-bukele-quiere-inaugurar-barca-137768182"
+      }
+    },
+    {
+      "id": "ES-humor-9",
+      "country": "ES",
+      "type": "humor",
+      "topic": "Satya Nadella",
+      "context": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "traffic": "100+",
+      "title": "😂 Humor: Satya Nadella",
+      "why": "Se está disparando en búsquedas en España AHORA (100+ búsquedas y subiendo). Lo que ha pasado: «Microsoft boss calls out 'ever-increasing tax' created by new AI models». La gente ya lo está comentando, así que un vídeo de humor se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
+      "script": "🎯 ÁNGULO VIRAL: «Microsoft boss calls out 'ever-increasing tax' created by new AI models». Busca aquí la incoherencia, la exageración o lo absurdo.\n🎬 GANCHO (0-3s): suelta el dato más fuerte a bocajarro — «Resulta que Satya Nadella… y aún no me lo creo.»\n😂 DESARROLLO (3-12s): tu reacción exagerada + imita a los típicos comentarios de redes sobre esto.\n🔥 REMATE (último seg): punchline o giro que invite a discutir (la polémica = más alcance).\n📌 CTA: pregunta que obligue a comentar — «¿Estoy yo solo o…?»",
+      "source": {
+        "name": "BBC",
+        "url": "https://www.bbc.com/news/articles/cwm22n3r0575o"
       }
     },
     {
       "id": "US-humor-10",
       "country": "US",
       "type": "humor",
-      "topic": "Sl Vs Ind",
-      "context": "IND vs SL 2026/27, IND vs SL 1st T20I Match Preview - India and Sri Lanka meet in Rajkot mismatch",
-      "traffic": "2000+",
-      "title": "😂 Humor: Sl Vs Ind",
-      "why": "Se está disparando en búsquedas en Estados Unidos AHORA (2000+ búsquedas y subiendo). Lo que ha pasado: «IND vs SL 2026/27, IND vs SL 1st T20I Match Preview - India and Sri Lanka meet in Rajkot mismatch». La gente ya lo está comentando, así que un vídeo de humor se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
-      "script": "🎯 ÁNGULO VIRAL: «IND vs SL 2026/27, IND vs SL 1st T20I Match Preview - India and Sri Lanka meet in Rajkot mismatch». Busca aquí la incoherencia, la exageración o lo absurdo.\n🎬 GANCHO (0-3s): suelta el dato más fuerte a bocajarro — «Resulta que Sl Vs Ind… y aún no me lo creo.»\n😂 DESARROLLO (3-12s): tu reacción exagerada + imita a los típicos comentarios de redes sobre esto.\n🔥 REMATE (último seg): punchline o giro que invite a discutir (la polémica = más alcance).\n📌 CTA: pregunta que obligue a comentar — «¿Estoy yo solo o…?»",
+      "topic": "Ashleigh Banfield",
+      "context": "The Murder of JonBenét Ramsey Rises to the No. 1 Spot in This Week’s Top 10",
+      "traffic": "1000+",
+      "title": "😂 Humor: Ashleigh Banfield",
+      "why": "Se está disparando en búsquedas en Estados Unidos AHORA (1000+ búsquedas y subiendo). Lo que ha pasado: «The Murder of JonBenét Ramsey Rises to the No. 1 Spot in This Week’s Top 10». La gente ya lo está comentando, así que un vídeo de humor se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
+      "script": "🎯 ÁNGULO VIRAL: «The Murder of JonBenét Ramsey Rises to the No. 1 Spot in This Week’s Top 10». Busca aquí la incoherencia, la exageración o lo absurdo.\n🎬 GANCHO (0-3s): suelta el dato más fuerte a bocajarro — «Resulta que Ashleigh Banfield… y aún no me lo creo.»\n😂 DESARROLLO (3-12s): tu reacción exagerada + imita a los típicos comentarios de redes sobre esto.\n🔥 REMATE (último seg): punchline o giro que invite a discutir (la polémica = más alcance).\n📌 CTA: pregunta que obligue a comentar — «¿Estoy yo solo o…?»",
       "source": {
-        "name": "Cricinfo",
-        "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-1st-t20i-1529238/match-preview"
+        "name": "Netflix",
+        "url": "https://www.netflix.com/tudum/articles/top-10-december-14-2026"
       }
     },
     {
-      "id": "US-rap-11",
-      "country": "US",
-      "type": "rap",
-      "topic": "Nancy Mace",
-      "context": "Epstein veto splits White House officials, as some worry Trump wasn’t prepared for political fallout",
-      "traffic": "500+",
-      "title": "🎤 Rap: Nancy Mace",
-      "why": "Se está disparando en búsquedas en Estados Unidos AHORA (500+ búsquedas y subiendo). Lo que ha pasado: «Epstein veto splits White House officials, as some worry Trump wasn’t prepared for political fallout». La gente ya lo está comentando, así que un vídeo de rap se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
-      "script": "🎯 ÁNGULO VIRAL: convierte «Epstein veto splits White House officials, as some worry Trump wasn’t prepared for political fallout» en barras con punchlines.\n🎤 ESTRIBILLO (2 líneas pegadizas) sobre Nancy Mace.\n🎶 ESTROFA (6-8 barras): cuenta la movida con rimas internas y nombres propios.\n🔥 PUNCHLINE final: el remate más fuerte en el último segundo (que haga loop).\n🎚️ BEAT: tempo medio-alto, deja huecos para los gestos.",
-      "source": {
-        "name": "CNN",
-        "url": "https://www.cnn.com/2026/12/19/politics/epstein-bill-veto-trump-fallout"
-      }
-    },
-    {
-      "id": "US-pov-12",
+      "id": "US-pov-11",
       "country": "US",
       "type": "pov",
-      "topic": "Angel Reese",
-      "context": "Former ESPN Star Jemele Hill Fires Back At Criticism Of Her Appearance",
+      "topic": "2027 Prime-time Tv Lineup Changes",
+      "context": "NBC, CBS and ABC Announce Major Prime-Time Changes for 2027",
       "traffic": "500+",
-      "title": "🎭 POV: Angel Reese",
-      "why": "Se está disparando en búsquedas en Estados Unidos AHORA (500+ búsquedas y subiendo). Lo que ha pasado: «Former ESPN Star Jemele Hill Fires Back At Criticism Of Her Appearance». La gente ya lo está comentando, así que un vídeo de POV se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
-      "script": "🎯 ÁNGULO VIRAL: ponte EN la situación de «Former ESPN Star Jemele Hill Fires Back At Criticism Of Her Appearance».\n🎬 TEXTO EN PANTALLA: «POV: te enteras de que Angel Reese…»\n🎭 ACTUACIÓN (0-10s): solo gestos y reacción, música in crescendo.\n🔄 GIRO (10-18s): cambia el punto de vista — resulta que tú eras parte de la historia.\n🔥 REMATE: frase final a cámara. Texto: «y así fue como…».",
+      "title": "🎭 POV: 2027 Prime-time Tv Lineup Changes",
+      "why": "Se está disparando en búsquedas en Estados Unidos AHORA (500+ búsquedas y subiendo). Lo que ha pasado: «NBC, CBS and ABC Announce Major Prime-Time Changes for 2027». La gente ya lo está comentando, así que un vídeo de POV se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
+      "script": "🎯 ÁNGULO VIRAL: ponte EN la situación de «NBC, CBS and ABC Announce Major Prime-Time Changes for 2027».\n🎬 TEXTO EN PANTALLA: «POV: te enteras de que 2027 Prime-time Tv Lineup Changes…»\n🎭 ACTUACIÓN (0-10s): solo gestos y reacción, música in crescendo.\n🔄 GIRO (10-18s): cambia el punto de vista — resulta que tú eras parte de la historia.\n🔥 REMATE: frase final a cámara. Texto: «y así fue como…».",
       "source": {
-        "name": "Yahoo Sports",
-        "url": "https://sports.yahoo.com/general/articles/former-espn-star-jemele-hill-140736805.html"
+        "name": "Newsweek",
+        "url": "https://www.newsweek.com/entertainment/nbc-cbs-and-abc-announce-major-prime-time-changes-for-2027-12858500"
+      }
+    },
+    {
+      "id": "US-rap-12",
+      "country": "US",
+      "type": "rap",
+      "topic": "Furious",
+      "context": "‘Full marks from me!’ It’s your top TV of 2026",
+      "traffic": "500+",
+      "title": "🎤 Rap: Furious",
+      "why": "Se está disparando en búsquedas en Estados Unidos AHORA (500+ búsquedas y subiendo). Lo que ha pasado: «‘Full marks from me!’ It’s your top TV of 2026». La gente ya lo está comentando, así que un vídeo de rap se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
+      "script": "🎯 ÁNGULO VIRAL: convierte «‘Full marks from me!’ It’s your top TV of 2026» en barras con punchlines.\n🎤 ESTRIBILLO (2 líneas pegadizas) sobre Furious.\n🎶 ESTROFA (6-8 barras): cuenta la movida con rimas internas y nombres propios.\n🔥 PUNCHLINE final: el remate más fuerte en el último segundo (que haga loop).\n🎚️ BEAT: tempo medio-alto, deja huecos para los gestos.",
+      "source": {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/full-marks-from-me-its-your-top-tv-of-2026"
       }
     },
     {
       "id": "US-humor-13",
       "country": "US",
       "type": "humor",
-      "topic": "Mcentee",
-      "context": "President Trump Watched John McEntee’s Speech At Turning Point. Then He Called Him.",
-      "traffic": "500+",
-      "title": "😂 Humor: Mcentee",
-      "why": "Se está disparando en búsquedas en Estados Unidos AHORA (500+ búsquedas y subiendo). Lo que ha pasado: «President Trump Watched John McEntee’s Speech At Turning Point. Then He Called Him.». La gente ya lo está comentando, así que un vídeo de humor se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
-      "script": "🎯 ÁNGULO VIRAL: «President Trump Watched John McEntee’s Speech At Turning Point. Then He Called Him.». Busca aquí la incoherencia, la exageración o lo absurdo.\n🎬 GANCHO (0-3s): suelta el dato más fuerte a bocajarro — «Resulta que Mcentee… y aún no me lo creo.»\n😂 DESARROLLO (3-12s): tu reacción exagerada + imita a los típicos comentarios de redes sobre esto.\n🔥 REMATE (último seg): punchline o giro que invite a discutir (la polémica = más alcance).\n📌 CTA: pregunta que obligue a comentar — «¿Estoy yo solo o…?»",
+      "topic": "Furious Hulu",
+      "context": "Emmy Rossum Thanks God She’s ‘Not 16, Pretty, and Nice Anymore’",
+      "traffic": "200+",
+      "title": "😂 Humor: Furious Hulu",
+      "why": "Se está disparando en búsquedas en Estados Unidos AHORA (200+ búsquedas y subiendo). Lo que ha pasado: «Emmy Rossum Thanks God She’s ‘Not 16, Pretty, and Nice Anymore’». La gente ya lo está comentando, así que un vídeo de humor se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
+      "script": "🎯 ÁNGULO VIRAL: «Emmy Rossum Thanks God She’s ‘Not 16, Pretty, and Nice Anymore’». Busca aquí la incoherencia, la exageración o lo absurdo.\n🎬 GANCHO (0-3s): suelta el dato más fuerte a bocajarro — «Resulta que Furious Hulu… y aún no me lo creo.»\n😂 DESARROLLO (3-12s): tu reacción exagerada + imita a los típicos comentarios de redes sobre esto.\n🔥 REMATE (último seg): punchline o giro que invite a discutir (la polémica = más alcance).\n📌 CTA: pregunta que obligue a comentar — «¿Estoy yo solo o…?»",
       "source": {
-        "name": "The New York Times",
-        "url": "https://www.nytimes.com/2026/12/21/us/politics/mcentee-trump-vance-rubio-2028.html"
+        "name": "Yahoo",
+        "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/emmy-rossum-thanks-god-she-151941255.html"
       }
     },
     {
       "id": "US-pov-14",
       "country": "US",
       "type": "pov",
-      "topic": "Mpox",
-      "context": "DC reports 53 mpox cases in 2026, health officials say",
+      "topic": "Monique Worrell",
+      "context": "Gov. DeSantis suspends Monique Worrell as Orange-Osceola state attorney for 2nd time",
       "traffic": "200+",
-      "title": "🎭 POV: Mpox",
-      "why": "Se está disparando en búsquedas en Estados Unidos AHORA (200+ búsquedas y subiendo). Lo que ha pasado: «DC reports 53 mpox cases in 2026, health officials say». La gente ya lo está comentando, así que un vídeo de POV se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
-      "script": "🎯 ÁNGULO VIRAL: ponte EN la situación de «DC reports 53 mpox cases in 2026, health officials say».\n🎬 TEXTO EN PANTALLA: «POV: te enteras de que Mpox…»\n🎭 ACTUACIÓN (0-10s): solo gestos y reacción, música in crescendo.\n🔄 GIRO (10-18s): cambia el punto de vista — resulta que tú eras parte de la historia.\n🔥 REMATE: frase final a cámara. Texto: «y así fue como…».",
+      "title": "🎭 POV: Monique Worrell",
+      "why": "Se está disparando en búsquedas en Estados Unidos AHORA (200+ búsquedas y subiendo). Lo que ha pasado: «Gov. DeSantis suspends Monique Worrell as Orange-Osceola state attorney for 2nd time». La gente ya lo está comentando, así que un vídeo de POV se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
+      "script": "🎯 ÁNGULO VIRAL: ponte EN la situación de «Gov. DeSantis suspends Monique Worrell as Orange-Osceola state attorney for 2nd time».\n🎬 TEXTO EN PANTALLA: «POV: te enteras de que Monique Worrell…»\n🎭 ACTUACIÓN (0-10s): solo gestos y reacción, música in crescendo.\n🔄 GIRO (10-18s): cambia el punto de vista — resulta que tú eras parte de la historia.\n🔥 REMATE: frase final a cámara. Texto: «y así fue como…».",
       "source": {
-        "name": "WUSA9",
-        "url": "https://www.wusa9.com/article/news/health/dc-reports-53-mpox-cases-2026-health-officials-say/65-5e1e66fe-479f-4dc6-a480-b9f147bea997"
+        "name": "WESH",
+        "url": "https://www.wesh.com/article/orange-osceola-state-attorney-monique-worrell-suspended/74759183"
       }
     },
     {
       "id": "US-rap-15",
       "country": "US",
       "type": "rap",
-      "topic": "Nvidia One Year Stock Projection",
-      "context": "Why Is NVIDIA Stock Falling Tuesday?",
+      "topic": "Mystery Virus",
+      "context": "What to Know About the Mysterious New MERS Cases in China",
       "traffic": "200+",
-      "title": "🎤 Rap: Nvidia One Year Stock Projection",
-      "why": "Se está disparando en búsquedas en Estados Unidos AHORA (200+ búsquedas y subiendo). Lo que ha pasado: «Why Is NVIDIA Stock Falling Tuesday?». La gente ya lo está comentando, así que un vídeo de rap se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
-      "script": "🎯 ÁNGULO VIRAL: convierte «Why Is NVIDIA Stock Falling Tuesday?» en barras con punchlines.\n🎤 ESTRIBILLO (2 líneas pegadizas) sobre Nvidia One Year Stock Projection.\n🎶 ESTROFA (6-8 barras): cuenta la movida con rimas internas y nombres propios.\n🔥 PUNCHLINE final: el remate más fuerte en el último segundo (que haga loop).\n🎚️ BEAT: tempo medio-alto, deja huecos para los gestos.",
+      "title": "🎤 Rap: Mystery Virus",
+      "why": "Se está disparando en búsquedas en Estados Unidos AHORA (200+ búsquedas y subiendo). Lo que ha pasado: «What to Know About the Mysterious New MERS Cases in China». La gente ya lo está comentando, así que un vídeo de rap se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
+      "script": "🎯 ÁNGULO VIRAL: convierte «What to Know About the Mysterious New MERS Cases in China» en barras con punchlines.\n🎤 ESTRIBILLO (2 líneas pegadizas) sobre Mystery Virus.\n🎶 ESTROFA (6-8 barras): cuenta la movida con rimas internas y nombres propios.\n🔥 PUNCHLINE final: el remate más fuerte en el último segundo (que haga loop).\n🎚️ BEAT: tempo medio-alto, deja huecos para los gestos.",
       "source": {
-        "name": "Benzinga",
-        "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64369356/why-is-nvidia-stock-falling-tuesday"
+        "name": "The New York Times",
+        "url": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html"
       }
     },
     {
       "id": "US-humor-16",
       "country": "US",
       "type": "humor",
-      "topic": "Jay Clayton",
-      "context": "Intelligence report Trump touted found midterms were secure, top senator says",
+      "topic": "Tennis Court",
+      "context": "Wimbledon expansion moves forward after court challenge",
       "traffic": "200+",
-      "title": "😂 Humor: Jay Clayton",
-      "why": "Se está disparando en búsquedas en Estados Unidos AHORA (200+ búsquedas y subiendo). Lo que ha pasado: «Intelligence report Trump touted found midterms were secure, top senator says». La gente ya lo está comentando, así que un vídeo de humor se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
-      "script": "🎯 ÁNGULO VIRAL: «Intelligence report Trump touted found midterms were secure, top senator says». Busca aquí la incoherencia, la exageración o lo absurdo.\n🎬 GANCHO (0-3s): suelta el dato más fuerte a bocajarro — «Resulta que Jay Clayton… y aún no me lo creo.»\n😂 DESARROLLO (3-12s): tu reacción exagerada + imita a los típicos comentarios de redes sobre esto.\n🔥 REMATE (último seg): punchline o giro que invite a discutir (la polémica = más alcance).\n📌 CTA: pregunta que obligue a comentar — «¿Estoy yo solo o…?»",
+      "title": "😂 Humor: Tennis Court",
+      "why": "Se está disparando en búsquedas en Estados Unidos AHORA (200+ búsquedas y subiendo). Lo que ha pasado: «Wimbledon expansion moves forward after court challenge». La gente ya lo está comentando, así que un vídeo de humor se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
+      "script": "🎯 ÁNGULO VIRAL: «Wimbledon expansion moves forward after court challenge». Busca aquí la incoherencia, la exageración o lo absurdo.\n🎬 GANCHO (0-3s): suelta el dato más fuerte a bocajarro — «Resulta que Tennis Court… y aún no me lo creo.»\n😂 DESARROLLO (3-12s): tu reacción exagerada + imita a los típicos comentarios de redes sobre esto.\n🔥 REMATE (último seg): punchline o giro que invite a discutir (la polémica = más alcance).\n📌 CTA: pregunta que obligue a comentar — «¿Estoy yo solo o…?»",
       "source": {
-        "name": "Democracy Docket",
-        "url": "https://www.democracydocket.com/news-alerts/intelligence-report-trump-touted-found-midterms-were-secure-top-senator-says/"
+        "name": "Reuters",
+        "url": "https://www.reuters.com/sports/tennis/wimbledon-expansion-plans-move-forward-after-court-challenge-2026-12-21/"
       }
     },
     {
       "id": "US-pov-17",
       "country": "US",
       "type": "pov",
-      "topic": "Bill Gates",
-      "context": "Nilay Patel on his biggest interviews of 2026 — and what comes next",
-      "traffic": "200+",
-      "title": "🎭 POV: Bill Gates",
-      "why": "Se está disparando en búsquedas en Estados Unidos AHORA (200+ búsquedas y subiendo). Lo que ha pasado: «Nilay Patel on his biggest interviews of 2026 — and what comes next». La gente ya lo está comentando, así que un vídeo de POV se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
-      "script": "🎯 ÁNGULO VIRAL: ponte EN la situación de «Nilay Patel on his biggest interviews of 2026 — and what comes next».\n🎬 TEXTO EN PANTALLA: «POV: te enteras de que Bill Gates…»\n🎭 ACTUACIÓN (0-10s): solo gestos y reacción, música in crescendo.\n🔄 GIRO (10-18s): cambia el punto de vista — resulta que tú eras parte de la historia.\n🔥 REMATE: frase final a cámara. Texto: «y así fue como…».",
+      "topic": "Elly De La Cruz",
+      "context": "Yankees Blockbuster Trade Pitch Lands Elly De La Cruz But Guts Farm System",
+      "traffic": "100+",
+      "title": "🎭 POV: Elly De La Cruz",
+      "why": "Se está disparando en búsquedas en Estados Unidos AHORA (100+ búsquedas y subiendo). Lo que ha pasado: «Yankees Blockbuster Trade Pitch Lands Elly De La Cruz But Guts Farm System». La gente ya lo está comentando, así que un vídeo de POV se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
+      "script": "🎯 ÁNGULO VIRAL: ponte EN la situación de «Yankees Blockbuster Trade Pitch Lands Elly De La Cruz But Guts Farm System».\n🎬 TEXTO EN PANTALLA: «POV: te enteras de que Elly De La Cruz…»\n🎭 ACTUACIÓN (0-10s): solo gestos y reacción, música in crescendo.\n🔄 GIRO (10-18s): cambia el punto de vista — resulta que tú eras parte de la historia.\n🔥 REMATE: frase final a cámara. Texto: «y así fue como…».",
       "source": {
-        "name": "The Verge",
-        "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic"
+        "name": "Yahoo Sports",
+        "url": "https://sports.yahoo.com/mlb/articles/yankees-blockbuster-trade-pitch-lands-023755986.html"
       }
     },
     {
       "id": "US-rap-18",
       "country": "US",
       "type": "rap",
-      "topic": "Jab",
-      "context": "Why a very early Alzheimer's jab trial is showing promise",
+      "topic": "Is The Stock Market Open On Christmas Eve",
+      "context": "23-Hour Stock Trading Was Meant to Change the Game. What’s Really Happened.",
       "traffic": "100+",
-      "title": "🎤 Rap: Jab",
-      "why": "Se está disparando en búsquedas en Estados Unidos AHORA (100+ búsquedas y subiendo). Lo que ha pasado: «Why a very early Alzheimer's jab trial is showing promise». La gente ya lo está comentando, así que un vídeo de rap se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
-      "script": "🎯 ÁNGULO VIRAL: convierte «Why a very early Alzheimer's jab trial is showing promise» en barras con punchlines.\n🎤 ESTRIBILLO (2 líneas pegadizas) sobre Jab.\n🎶 ESTROFA (6-8 barras): cuenta la movida con rimas internas y nombres propios.\n🔥 PUNCHLINE final: el remate más fuerte en el último segundo (que haga loop).\n🎚️ BEAT: tempo medio-alto, deja huecos para los gestos.",
+      "title": "🎤 Rap: Is The Stock Market Open On Christmas Eve",
+      "why": "Se está disparando en búsquedas en Estados Unidos AHORA (100+ búsquedas y subiendo). Lo que ha pasado: «23-Hour Stock Trading Was Meant to Change the Game. What’s Really Happened.». La gente ya lo está comentando, así que un vídeo de rap se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
+      "script": "🎯 ÁNGULO VIRAL: convierte «23-Hour Stock Trading Was Meant to Change the Game. What’s Really Happened.» en barras con punchlines.\n🎤 ESTRIBILLO (2 líneas pegadizas) sobre Is The Stock Market Open On Christmas Eve.\n🎶 ESTROFA (6-8 barras): cuenta la movida con rimas internas y nombres propios.\n🔥 PUNCHLINE final: el remate más fuerte en el último segundo (que haga loop).\n🎚️ BEAT: tempo medio-alto, deja huecos para los gestos.",
       "source": {
-        "name": "BBC",
-        "url": "https://www.bbc.com/news/articles/crjww3pj4pzyo"
+        "name": "Barron's",
+        "url": "https://www.barrons.com/articles/nvidia-sandisk-tesla-overnight-trading-9ea489d7"
       }
     },
     {
       "id": "US-humor-19",
       "country": "US",
       "type": "humor",
-      "topic": "Child",
-      "context": "Parenting advice YouTuber Ruby Franke, convicted of child abuse in Utah, not granted parole",
+      "topic": "Detroit Weather",
+      "context": "Record temperatures possible in Metro Detroit on Wednesday",
       "traffic": "100+",
-      "title": "😂 Humor: Child",
-      "why": "Se está disparando en búsquedas en Estados Unidos AHORA (100+ búsquedas y subiendo). Lo que ha pasado: «Parenting advice YouTuber Ruby Franke, convicted of child abuse in Utah, not granted parole». La gente ya lo está comentando, así que un vídeo de humor se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
-      "script": "🎯 ÁNGULO VIRAL: «Parenting advice YouTuber Ruby Franke, convicted of child abuse in Utah, not granted parole». Busca aquí la incoherencia, la exageración o lo absurdo.\n🎬 GANCHO (0-3s): suelta el dato más fuerte a bocajarro — «Resulta que Child… y aún no me lo creo.»\n😂 DESARROLLO (3-12s): tu reacción exagerada + imita a los típicos comentarios de redes sobre esto.\n🔥 REMATE (último seg): punchline o giro que invite a discutir (la polémica = más alcance).\n📌 CTA: pregunta que obligue a comentar — «¿Estoy yo solo o…?»",
+      "title": "😂 Humor: Detroit Weather",
+      "why": "Se está disparando en búsquedas en Estados Unidos AHORA (100+ búsquedas y subiendo). Lo que ha pasado: «Record temperatures possible in Metro Detroit on Wednesday». La gente ya lo está comentando, así que un vídeo de humor se sube a la ola justo cuando el algoritmo más empuja. Cuanta más polémica o sorpresa, más se comparte. Súbelo hoy, mañana ya estará frío.",
+      "script": "🎯 ÁNGULO VIRAL: «Record temperatures possible in Metro Detroit on Wednesday». Busca aquí la incoherencia, la exageración o lo absurdo.\n🎬 GANCHO (0-3s): suelta el dato más fuerte a bocajarro — «Resulta que Detroit Weather… y aún no me lo creo.»\n😂 DESARROLLO (3-12s): tu reacción exagerada + imita a los típicos comentarios de redes sobre esto.\n🔥 REMATE (último seg): punchline o giro que invite a discutir (la polémica = más alcance).\n📌 CTA: pregunta que obligue a comentar — «¿Estoy yo solo o…?»",
       "source": {
-        "name": "NBC News",
-        "url": "https://www.nbcnews.com/news/us-news/parenting-youtuber-ruby-franke-child-abuse-not-granted-parole-rcna615906"
+        "name": "FOX 2 Detroit",
+        "url": "https://www.fox2detroit.com/news/warm-temperatures-rain-wednesday-wind-advisory-effect-overnight"
       }
     }
   ]
